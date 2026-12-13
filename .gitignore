@@ -1,0 +1,29 @@
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Frontend (Node / Vite / React)
+node_modules/
+dist/
+build/
+
+# Archives & OS Artifacts
+*.rar
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
