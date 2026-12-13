@@ -1,0 +1,13 @@
+doctorId,name,department
+DOC001,"dr. Andi Pratama, Sp.PD",Penyakit Dalam
+DOC002,"dr. Siti Rahmawati, Sp.JP",Kardiologi
+DOC003,"dr. Budi Santoso, Sp.N",Neurologi
+DOC004,"dr. Maya Kusuma, Sp.P",Pulmonologi
+DOC005,"dr. Reza Firmansyah, Sp.An",Anestesi & ICU
+DOC006,"dr. Nadia Putri, Sp.GK",Gizi Klinik
+DOC007,"dr. Hendra Wijaya, Sp.B",Bedah Umum
+DOC008,"dr. Clara Tanuwijaya, Sp.PD-KGEH",Gastroenterologi
+DOC009,"dr. Dimas Saputra, Sp.EM",Instalasi Gawat Darurat
+DOC010,"dr. Rina Marlina, Sp.PD-KGH",Nefrologi
+DOC011,"dr. Kevin Gunawan, Sp.S",Saraf
+DOC012,"dr. Intan Permata, Sp.FK",Farmakologi Klinik

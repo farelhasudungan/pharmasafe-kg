@@ -1,0 +1,32 @@
+unitId,roomName,capacity
+RU01,Cardiac Surgery,32
+RU02,Cardiac Vascular Intensive Care Unit (CVICU),15
+RU03,Cardiology,12
+RU04,Cardiology Surgery Intermediate,35
+RU05,Coronary Care Unit (CCU),20
+RU06,Discharge Lounge,19
+RU07,Emergency Department,19
+RU08,Emergency Department Observation,16
+RU09,Hematology/Oncology,35
+RU10,Hematology/Oncology Intermediate,15
+RU11,Med/Surg,33
+RU12,Med/Surg/GYN,35
+RU13,Med/Surg/Trauma,40
+RU14,Medical Intensive Care Unit (MICU),29
+RU15,Medical/Surgical Intensive Care Unit (MICU/SICU),14
+RU16,Medicine,30
+RU17,Medicine/Cardiology,25
+RU18,Medicine/Cardiology Intermediate,13
+RU19,Neuro Intermediate,12
+RU20,Neuro Stepdown,14
+RU21,Neuro Surgical Intensive Care Unit (Neuro SICU),18
+RU22,Neurology,19
+RU23,Observation,28
+RU24,PACU,31
+RU25,Psychiatry,12
+RU26,Surgery/Trauma,29
+RU27,Surgical Intensive Care Unit (SICU),18
+RU28,Transplant,34
+RU29,Trauma SICU (TSICU),32
+RU30,Unknown,34
+RU31,Vascular,29

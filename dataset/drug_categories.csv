@@ -1,0 +1,122 @@
+catCode,catName,level,parentCode
+N,Nervous System,1,
+N02,Analgesics,2,N
+N02B,Other analgesics and antipyretics,3,N02
+U,Unclassified,1,
+U00,Unclassified,2,U
+U00A,Unclassified (perlu pemetaan manual),3,U00
+J,Antiinfectives for Systemic Use,1,
+J05,Antivirals for systemic use,2,J
+J05A,Direct acting antivirals,3,J05
+B,Blood & Blood Forming Organs,1,
+B05,Blood substitutes and perfusion solutions,2,B
+B05A,Blood and related products,3,B05
+R,Respiratory System,1,
+R03,Drugs for obstructive airway diseases,2,R
+R03A,Unclassified,3,R03
+M,Musculo-Skeletal System,1,
+M04,Antigout preparations,2,M
+M04A,Antigout preparations,3,M04
+N05,Psycholeptics,2,N
+N05B,Anxiolytics,3,N05
+B01,Antithrombotic agents,2,B
+B01A,Antithrombotic agents,3,B01
+C,Cardiovascular System,1,
+C01,Cardiac therapy,2,C
+C01B,Unclassified,3,C01
+C08,Calcium channel blockers,2,C
+C08C,Selective calcium channel blockers (vascular),3,C08
+C07,Beta blocking agents,2,C
+C07A,Beta blocking agents,3,C07
+C10,Lipid modifying agents,2,C
+C10A,Unclassified,3,C10
+J01,Antibacterials for systemic use,2,J
+J01F,Unclassified,3,J01
+A,Alimentary Tract & Metabolism,1,
+A06,Drugs for constipation,2,A
+A06A,Drugs for constipation,3,A06
+N06,Psychoanaleptics,2,N
+N06A,Antidepressants,3,N06
+A12,Mineral supplements,2,A
+A12A,Calcium,3,A12
+C09,Agents acting on the renin-angiotensin system,2,C
+C09A,Unclassified,3,C09
+J01D,Other beta-lactam antibacterials,3,J01
+D,Dermatologicals,1,
+D08,Antiseptics and disinfectants,2,D
+D08A,Antiseptics and disinfectants,3,D08
+J01M,Quinolone antibacterials,3,J01
+C02,Antihypertensives,2,C
+C02A,Unclassified,3,C02
+B03,Antianemic preparations,2,B
+B03B,Vitamin B12 and folic acid,3,B03
+H,Systemic Hormonal Preparations,1,
+H02,Corticosteroids for systemic use,2,H
+H02A,Unclassified,3,H02
+N05C,Hypnotics and sedatives,3,N05
+C01A,Cardiac glycosides,3,C01
+C08D,Selective calcium channel blockers (direct cardiac),3,C08
+R06,Antihistamines for systemic use,2,R
+R06A,Antihistamines for systemic use,3,R06
+N03,Antiepileptics,2,N
+N03A,Antiepileptics,3,N03
+A02,Drugs for acid related disorders,2,A
+A02B,Drugs for peptic ulcer and GERD,3,A02
+N02A,Opioids,3,N02
+B03A,Iron preparations,3,B03
+J02,Antimycotics for systemic use,2,J
+J02A,Antimycotics for systemic use,3,J02
+R03B,Unclassified,3,R03
+C03,Diuretics,2,C
+C03C,High-ceiling diuretics,3,C03
+H04,Pancreatic hormones,2,H
+H04A,Glycogenolytic hormones,3,H04
+A03,Drugs for functional gastrointestinal disorders,2,A
+A03A,Drugs for functional gastrointestinal disorders,3,A03
+N05A,Antipsychotics,3,N05
+C02D,Arteriolar smooth muscle agents,3,C02
+L,Antineoplastic & Immunomodulating,1,
+L01,Antineoplastic agents,2,L
+L01X,Other antineoplastic agents,3,L01
+M01,Antiinflammatory and antirheumatic products,2,M
+M01A,Unclassified,3,M01
+J07,Vaccines,2,J
+J07B,Viral vaccines,3,J07
+A10,Drugs used in diabetes,2,A
+A10A,Insulins and analogues,3,A10
+C01D,Vasodilators used in cardiac diseases,3,C01
+H03,Thyroid therapy,2,H
+H03A,Thyroid preparations,3,H03
+N01,Anesthetics,2,N
+N01B,Unclassified,3,N01
+C09C,Unclassified,3,C09
+A12C,Other mineral supplements,3,A12
+A10B,Unclassified,3,A10
+A03F,Propulsives,3,A03
+C03B,Unclassified,3,C03
+J01X,Other antibacterials,3,J01
+C01C,Cardiac stimulants excl. cardiac glycosides,3,C01
+A11,Vitamins,3,A11
+A11A,Multivitamins,3,A11
+D06,Topical antibiotics and chemotherapeutics,2,D
+D06A,Antibiotics for topical use,3,D06
+N07,Other nervous system drugs,2,N
+N07A,Parasympathomimetics,3,N07
+N07B,Drugs used in addictive disorders,3,N07
+A04,Antiemetics and antinauseants,2,A
+A04A,Antiemetics and antinauseants,3,A04
+B02,Antihemorrhagics,2,B
+B02B,Vitamin K and other hemostatics,3,B02
+J01C,Unclassified,3,J01
+J07A,Bacterial vaccines,3,J07
+A12B,Potassium,3,A12
+N01A,Unclassified,3,N01
+B05X,IV solution additives,3,B05
+C03D,Potassium-sparing agents,3,C03
+J01E,Sulfonamides and trimethoprim,3,J01
+G,Genito-Urinary System,1,
+G04,Urologicals,2,G
+G04C,Drugs used in benign prostatic hypertrophy,3,G04
+A11D,Vitamin B1,3,A11
+H01,Pituitary and hypothalamic hormones,2,H
+H01B,Posterior pituitary lobe hormones,3,H01

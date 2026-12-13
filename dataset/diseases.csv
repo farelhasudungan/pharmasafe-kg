@@ -1,0 +1,1473 @@
+icdCode,diseaseName,isChronic
+00845,Intestinal infection due to Clostridium difficile,False
+0088,"Intestinal infection due to other organism, not elsewhere classified",False
+0380,Streptococcal septicemia,False
+0383,Septicemia due to anaerobes,False
+03842,Septicemia due to escherichia coli [E. coli],False
+03843,Septicemia due to pseudomonas,False
+03849,Other septicemia due to gram-negative organisms,False
+0388,Other specified septicemias,False
+0389,Unspecified septicemia,False
+04102,"Streptococcus infection in conditions classified elsewhere and of unspecified site, streptococcus, group B",False
+04104,"Streptococcus infection in conditions classified elsewhere and of unspecified site, streptococcus, group D [Enterococcus]",False
+04109,"Streptococcus infection in conditions classified elsewhere and of unspecified site, other streptococcus",False
+04110,"Staphylococcus infection in conditions classified elsewhere and of unspecified site, staphylococcus, unspecified",False
+04111,Methicillin susceptible Staphylococcus aureus in conditions classified elsewhere and of unspecified site,False
+04112,Methicillin resistant Staphylococcus aureus in conditions classified elsewhere and of unspecified site,False
+04119,"Staphylococcus infection in conditions classified elsewhere and of unspecified site, other staphylococcus",False
+0413,Friedländer's bacillus infection in conditions classified elsewhere and of unspecified site,False
+04149,Other and unspecified Escherichia coli [E. coli],False
+0416,Proteus (mirabilis) (morganii) infection in conditions classified elsewhere and of unspecified site,False
+0417,Pseudomonas infection in conditions classified elsewhere and of unspecified site,False
+04184,"Other specified bacterial infections in conditions classified elsewhere and of unspecified site, other anaerobes",False
+04185,"Other specified bacterial infections in conditions classified elsewhere and of unspecified site, other gram-negative organisms",False
+07032,Chronic viral hepatitis B without mention of hepatic coma without mention of hepatitis delta,True
+07044,Chronic hepatitis C with hepatic coma,True
+07054,Chronic hepatitis C without mention of hepatic coma,True
+07070,Unspecified viral hepatitis C without hepatic coma,False
+07071,Unspecified viral hepatitis C with hepatic coma,False
+1120,Candidiasis of mouth,False
+1121,Candidiasis of vulva and vagina,False
+1122,Candidiasis of other urogenital sites,False
+1123,Candidiasis of skin and nails,False
+11289,Other candidiasis of other specified sites,False
+1173,Aspergillosis,False
+1179,Other and unspecified mycoses,False
+1369,Unspecified infectious and parasitic diseases,False
+1419,"Malignant neoplasm of tongue, unspecified",False
+1505,Malignant neoplasm of lower third of esophagus,False
+1540,Malignant neoplasm of rectosigmoid junction,False
+1541,Malignant neoplasm of rectum,False
+1543,"Malignant neoplasm of anus, unspecified site",False
+1548,"Malignant neoplasm of other sites of rectum, rectosigmoid junction, and anus",False
+1551,Malignant neoplasm of intrahepatic bile ducts,False
+1560,Malignant neoplasm of gallbladder,False
+1571,Malignant neoplasm of body of pancreas,False
+1622,Malignant neoplasm of main bronchus,False
+1625,"Malignant neoplasm of lower lobe, bronchus or lung",False
+1629,"Malignant neoplasm of bronchus and lung, unspecified",False
+1741,Malignant neoplasm of central portion of female breast,False
+1759,Malignant neoplasm of other and unspecified sites of male breast,False
+1962,Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes,False
+1968,Secondary and unspecified malignant neoplasm of lymph nodes of multiple sites,False
+1970,Secondary malignant neoplasm of lung,False
+1971,Secondary malignant neoplasm of mediastinum,False
+1977,"Malignant neoplasm of liver, secondary",False
+1978,Secondary malignant neoplasm of other digestive organs and spleen,False
+1980,Secondary malignant neoplasm of kidney,True
+1983,Secondary malignant neoplasm of brain and spinal cord,False
+1985,Secondary malignant neoplasm of bone and bone marrow,False
+1987,Secondary malignant neoplasm of adrenal gland,True
+1991,Other malignant neoplasm without specification of site,False
+20190,"Hodgkin's disease, unspecified type, unspecified site, extranodal and solid organ sites",False
+20210,"Mycosis fungoides, unspecified site, extranodal and solid organ sites",False
+20300,"Multiple myeloma, without mention of having achieved remission",False
+20500,"Acute myeloid leukemia, without mention of having achieved remission",False
+20501,"Acute myeloid leukemia, in remission",False
+2127,Benign neoplasm of heart,False
+2252,Benign neoplasm of cerebral meninges,False
+2330,Carcinoma in situ of breast,False
+23871,Essential thrombocythemia,False
+2397,Neoplasm of unspecified nature of endocrine glands and other parts of nervous system,False
+2410,Nontoxic uninodular goiter,False
+2411,Nontoxic multinodular goiter,False
+2449,Unspecified acquired hypothyroidism,False
+2469,Unspecified disorder of thyroid,False
+24900,"Secondary diabetes mellitus without mention of complication, not stated as uncontrolled, or unspecified",True
+25000,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",True
+25002,"Diabetes mellitus without mention of complication, type II or unspecified type, uncontrolled",True
+25012,"Diabetes with ketoacidosis, type II or unspecified type, uncontrolled",True
+25022,"Diabetes with hyperosmolarity, type II or unspecified type, uncontrolled",True
+25040,"Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled",True
+25050,"Diabetes with ophthalmic manifestations, type II or unspecified type, not stated as uncontrolled",True
+25060,"Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",True
+25062,"Diabetes with neurological manifestations, type II or unspecified type, uncontrolled",True
+25080,"Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",True
+25082,"Diabetes with other specified manifestations, type II or unspecified type, uncontrolled",True
+2511,Other specified hypoglycemia,False
+2536,Other disorders of neurohypophysis,False
+25541,Glucocorticoid deficiency,False
+2555,Other adrenal hypofunction,True
+2639,Unspecified protein-calorie malnutrition,False
+2651,Other and unspecified manifestations of thiamine deficiency,False
+2662,Other B-complex deficiencies,False
+2720,Pure hypercholesterolemia,False
+2724,Other and unspecified hyperlipidemia,False
+2749,"Gout, unspecified",False
+2752,Disorders of magnesium metabolism,False
+2753,Disorders of phosphorus metabolism,False
+27542,Hypercalcemia,False
+2760,Hyperosmolality and/or hypernatremia,False
+2761,Hyposmolality and/or hyponatremia,False
+2762,Acidosis,False
+2763,Alkalosis,False
+2764,Mixed acid-base balance disorder,False
+27651,Dehydration,False
+27652,Hypovolemia,False
+27669,Other fluid overload,False
+2767,Hyperpotassemia,False
+2768,Hypopotassemia,False
+2769,Electrolyte and fluid disorders not elsewhere classified,False
+27800,"Obesity, unspecified",False
+2800,Iron deficiency anemia secondary to blood loss (chronic),True
+2809,"Iron deficiency anemia, unspecified",False
+2810,Pernicious anemia,False
+2819,Unspecified deficiency anemia,False
+28411,Antineoplastic chemotherapy induced pancytopenia,False
+28412,Other drug-induced pancytopenia,False
+28419,Other pancytopenia,False
+2851,Acute posthemorrhagic anemia,False
+28521,Anemia in chronic kidney disease,True
+28529,Anemia of other chronic disease,True
+2853,Antineoplastic chemotherapy induced anemia,False
+2859,"Anemia, unspecified",False
+2866,Defibrination syndrome,False
+2869,Other and unspecified coagulation defects,False
+28749,Other secondary thrombocytopenia,False
+2875,"Thrombocytopenia, unspecified",False
+28804,Neutropenia due to infection,False
+28860,"Leukocytosis, unspecified",False
+2910,Alcohol withdrawal delirium,False
+29181,Alcohol withdrawal,False
+29281,Drug-induced delirium,False
+29284,Drug-induced mood disorder,False
+2930,Delirium due to conditions classified elsewhere,False
+29411,Dementia in conditions classified elsewhere with behavioral disturbance,False
+29420,"Dementia, unspecified, without behavioral disturbance",False
+29520,"Catatonic type schizophrenia, unspecified",False
+29530,"Paranoid type schizophrenia, unspecified",False
+29532,"Paranoid type schizophrenia, chronic",True
+29570,"Schizoaffective disorder, unspecified",False
+29574,"Schizoaffective disorder, chronic with acute exacerbation",True
+29633,"Major depressive affective disorder, recurrent episode, severe, without mention of psychotic behavior",False
+29660,"Bipolar I disorder, most recent episode (or current) mixed, unspecified",False
+29680,"Bipolar disorder, unspecified",False
+2989,Unspecified psychosis,False
+29900,"Autistic disorder, current or active state",False
+30000,"Anxiety state, unspecified",False
+30001,Panic disorder without agoraphobia,False
+3004,Dysthymic disorder,False
+30183,Borderline personality disorder,False
+30301,"Acute alcoholic intoxication in alcoholism, continuous",False
+30390,"Other and unspecified alcohol dependence, unspecified",False
+30391,"Other and unspecified alcohol dependence, continuous",False
+30393,"Other and unspecified alcohol dependence, in remission",False
+30500,"Alcohol abuse, unspecified",False
+30501,"Alcohol abuse, continuous",False
+30503,"Alcohol abuse, in remission",False
+3051,Tobacco use disorder,False
+30521,"Cannabis abuse, continuous",False
+30553,"Opioid abuse, in remission",False
+30560,"Cocaine abuse, unspecified",False
+30590,"Other, mixed, or unspecified drug abuse, unspecified",False
+30981,Posttraumatic stress disorder,False
+311,"Depressive disorder, not elsewhere classified",False
+3129,Unspecified disturbance of conduct,False
+31401,Attention deficit disorder with hyperactivity,False
+3240,Intracranial abscess,False
+32723,Obstructive sleep apnea (adult)(pediatric),False
+3310,Alzheimer's disease,False
+3314,Obstructive hydrocephalus,False
+3331,Essential and other specified forms of tremor,False
+33520,Amyotrophic lateral sclerosis,False
+33812,Acute post-thoracotomy pain,False
+33818,Other acute postoperative pain,False
+33819,Other acute pain,False
+33829,Other chronic pain,True
+3383,Neoplasm related pain (acute) (chronic),True
+3393,"Drug induced headache, not elsewhere classified",False
+340,Multiple sclerosis,False
+34290,"Hemiplegia, unspecified, affecting unspecified side",False
+3453,Grand mal status,False
+34550,"Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, without mention of intractable epilepsy",False
+34590,"Epilepsy, unspecified, without mention of intractable epilepsy",False
+34600,"Migraine with aura, without mention of intractable migraine without mention of status migrainosus",False
+34690,"Migraine, unspecified, without mention of intractable migraine without mention of status migrainosus",False
+34830,"Encephalopathy, unspecified",False
+34831,Metabolic encephalopathy,False
+34839,Other encephalopathy,False
+3484,Compression of brain,False
+3485,Cerebral edema,False
+3489,Unspecified condition of brain,False
+34982,Toxic encephalopathy,False
+3559,Mononeuritis of unspecified site,False
+3569,Unspecified hereditary and idiopathic peripheral neuropathy,False
+3572,Polyneuropathy in diabetes,True
+3575,Alcoholic polyneuropathy,False
+36201,Background diabetic retinopathy,False
+36230,"Retinal vascular occlusion, unspecified",False
+36250,"Macular degeneration (senile), unspecified",False
+3659,Unspecified glaucoma,False
+3682,Diplopia,False
+37950,"Nystagmus, unspecified",False
+38010,"Infective otitis externa, unspecified",False
+38531,Cholesteatoma of attic,False
+3898,Other specified forms of hearing loss,False
+3899,Unspecified hearing loss,False
+3940,Mitral stenosis,False
+3968,Multiple involvement of mitral and aortic valves,False
+3970,Diseases of tricuspid valve,False
+4019,Unspecified essential hypertension,True
+40300,"Hypertensive chronic kidney disease, malignant, with chronic kidney disease stage I through stage IV, or unspecified",True
+40390,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified",True
+40391,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage V or end stage renal disease",True
+40491,"Hypertensive heart and chronic kidney disease, unspecified, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",True
+41071,"Subendocardial infarction, initial episode of care",False
+4111,Intermediate coronary syndrome,False
+41189,"Other acute and subacute forms of ischemic heart disease, other",False
+412,Old myocardial infarction,False
+4139,Other and unspecified angina pectoris,False
+41400,"Coronary atherosclerosis of unspecified type of vessel, native or graft",False
+41401,Coronary atherosclerosis of native coronary artery,False
+41402,Coronary atherosclerosis of autologous vein bypass graft,False
+4142,Chronic total occlusion of coronary artery,True
+4148,Other specified forms of chronic ischemic heart disease,True
+4149,"Chronic ischemic heart disease, unspecified",True
+4150,Acute cor pulmonale,False
+41519,Other pulmonary embolism and infarction,False
+4168,Other chronic pulmonary heart diseases,True
+4238,Other specified diseases of pericardium,False
+4239,Unspecified disease of pericardium,False
+4240,Mitral valve disorders,False
+4241,Aortic valve disorders,False
+4254,Other primary cardiomyopathies,False
+4259,"Secondary cardiomyopathy, unspecified",False
+4260,"Atrioventricular block, complete",False
+42612,Mobitz (type) II atrioventricular block,False
+4263,Other left bundle branch block,False
+4264,Right bundle branch block,False
+4271,Paroxysmal ventricular tachycardia,False
+42731,Atrial fibrillation,False
+42732,Atrial flutter,False
+42769,Other premature beats,False
+42789,Other specified cardiac dysrhythmias,False
+4280,"Congestive heart failure, unspecified",True
+42821,Acute systolic heart failure,True
+42822,Chronic systolic heart failure,True
+42823,Acute on chronic systolic heart failure,True
+42830,"Diastolic heart failure, unspecified",True
+42832,Chronic diastolic heart failure,True
+42833,Acute on chronic diastolic heart failure,True
+42842,Chronic combined systolic and diastolic heart failure,True
+42843,Acute on chronic combined systolic and diastolic heart failure,True
+4293,Cardiomegaly,False
+430,Subarachnoid hemorrhage,False
+431,Intracerebral hemorrhage,False
+43310,Occlusion and stenosis of carotid artery without mention of cerebral infarction,False
+43491,"Cerebral artery occlusion, unspecified with cerebral infarction",False
+4370,Cerebral atherosclerosis,False
+4373,"Cerebral aneurysm, nonruptured",False
+4380,"Late effects of cerebrovascular disease, cognitive deficits",False
+43811,"Late effects of cerebrovascular disease, aphasia",False
+43820,"Late effects of cerebrovascular disease, hemiplegia affecting unspecified side",False
+43889,Other late effects of cerebrovascular disease,False
+4400,Atherosclerosis of aorta,False
+4401,Atherosclerosis of renal artery,True
+44102,"Dissection of aorta, abdominal",False
+4414,Abdominal aneurysm without mention of rupture,False
+44329,Dissection of other artery,False
+4439,"Peripheral vascular disease, unspecified",False
+44489,Embolism and thrombosis of other specified artery,False
+4471,Stricture of artery,False
+4473,Hyperplasia of renal artery,True
+45182,Phlebitis and thrombophlebitis of superficial veins of upper extremities,False
+45383,"Acute venous embolism and thrombosis of upper extremity, unspecified",False
+45385,Acute venous embolism and thrombosis of subclavian veins,False
+4556,Unspecified hemorrhoids without mention of complication,False
+4558,Unspecified hemorrhoids with other complication,False
+4561,Esophageal varices without mention of bleeding,False
+45620,"Esophageal varices in diseases classified elsewhere, with bleeding",False
+4568,Varices of other sites,False
+4571,Other lymphedema,False
+4580,Orthostatic hypotension,False
+45829,Other iatrogenic hypotension,False
+4588,Other specified hypotension,False
+4589,"Hypotension, unspecified",False
+4592,Compression of vein,False
+45981,"Venous (peripheral) insufficiency, unspecified",False
+45989,Other specified disorders of circulatory system,False
+46400,Acute laryngitis without mention of obstruction,False
+4660,Acute bronchitis,False
+4739,Unspecified sinusitis (chronic),True
+4779,"Allergic rhinitis, cause unspecified",False
+4809,"Viral pneumonia, unspecified",False
+4820,Pneumonia due to Klebsiella pneumoniae,False
+48241,Methicillin susceptible pneumonia due to Staphylococcus aureus,False
+48242,Methicillin resistant pneumonia due to Staphylococcus aureus,False
+48249,Other Staphylococcus pneumonia,False
+4829,"Bacterial pneumonia, unspecified",False
+4846,Pneumonia in aspergillosis,False
+486,"Pneumonia, organism unspecified",False
+4870,Influenza with pneumonia,False
+49121,Obstructive chronic bronchitis with (acute) exacerbation,True
+4928,Other emphysema,False
+49390,"Asthma, unspecified type, unspecified",True
+4940,Bronchiectasis without acute exacerbation,False
+496,"Chronic airway obstruction, not elsewhere classified",True
+5070,Pneumonitis due to inhalation of food or vomitus,False
+5109,Empyema without mention of fistula,False
+5110,Pleurisy without mention of effusion or current tuberculosis,False
+51189,"Other specified forms of effusion, except tuberculous",False
+5119,Unspecified pleural effusion,False
+5121,Iatrogenic pneumothorax,False
+514,Pulmonary congestion and hypostasis,False
+515,Postinflammatory pulmonary fibrosis,False
+5168,Other specified alveolar and parietoalveolar pneumonopathies,False
+5180,Pulmonary collapse,False
+5184,"Acute edema of lung, unspecified",False
+51851,Acute respiratory failure following trauma and surgery,False
+5187,Transfusion related acute lung injury (TRALI),False
+51881,Acute respiratory failure,False
+51889,"Other diseases of lung, not elsewhere classified",False
+5262,Other cysts of jaws,False
+53010,"Esophagitis, unspecified",False
+53012,Acute esophagitis,False
+5305,Dyskinesia of esophagus,False
+53081,Esophageal reflux,False
+53085,Barrett's esophagus,False
+53140,"Chronic or unspecified gastric ulcer with hemorrhage, without mention of obstruction",True
+53190,"Gastric ulcer, unspecified as acute or chronic, without mention of hemorrhage or perforation, without mention of obstruction",True
+53240,"Chronic or unspecified duodenal ulcer with hemorrhage, without mention of obstruction",True
+53290,"Duodenal ulcer, unspecified as acute or chronic, without hemorrhage or perforation, without mention of obstruction",True
+53550,"Unspecified gastritis and gastroduodenitis, without mention of hemorrhage",False
+53560,"Duodenitis, without mention of hemorrhage",False
+5370,Acquired hypertrophic pyloric stenosis,False
+53789,Other specified disorders of stomach and duodenum,False
+5400,Acute appendicitis with generalized peritonitis,False
+5531,Umbilical hernia without mention of obstruction or gangrene,False
+55320,"Ventral, unspecified, hernia without mention of obstruction or gangrene",False
+55329,Other ventral hernia without mention of obstruction or gangrene,False
+5533,Diaphragmatic hernia without mention of obstruction or gangrene,False
+5559,Regional enteritis of unspecified site,False
+5570,Acute vascular insufficiency of intestine,False
+5579,Unspecified vascular insufficiency of intestine,False
+5589,Other and unspecified noninfectious gastroenteritis and colitis,False
+5601,Paralytic ileus,False
+56089,Other specified intestinal obstruction,False
+56210,Diverticulosis of colon (without mention of hemorrhage),False
+56400,"Constipation, unspecified",False
+56409,Other constipation,False
+5641,Irritable bowel syndrome,False
+56722,Peritoneal abscess,False
+56723,Spontaneous bacterial peritonitis,False
+56789,Other specified peritonitis,False
+5680,Peritoneal adhesions (postoperative) (postinfection),False
+56889,Other specified disorders of peritoneum,False
+5693,Hemorrhage of rectum and anus,False
+56942,Anal or rectal pain,False
+56981,"Fistula of intestine, excluding rectum and anus",False
+56989,Other specified disorders of intestine,False
+570,Acute and subacute necrosis of liver,False
+5711,Acute alcoholic hepatitis,False
+5712,Alcoholic cirrhosis of liver,True
+5715,Cirrhosis of liver without mention of alcohol,True
+5718,Other chronic nonalcoholic liver disease,True
+5720,Abscess of liver,False
+5722,Hepatic encephalopathy,False
+5723,Portal hypertension,True
+5730,Chronic passive congestion of liver,True
+5733,"Hepatitis, unspecified",False
+57450,"Calculus of bile duct without mention of cholecystitis, without mention of obstruction",False
+57512,Acute and chronic cholecystitis,True
+5761,Cholangitis,False
+5762,Obstruction of bile duct,False
+5768,Other specified disorders of biliary tract,False
+5770,Acute pancreatitis,False
+5771,Chronic pancreatitis,True
+5772,Cyst and pseudocyst of pancreas,False
+5778,Other specified diseases of pancreas,False
+5781,Blood in stool,False
+5789,"Hemorrhage of gastrointestinal tract, unspecified",False
+5809,Acute glomerulonephritis with unspecified pathological lesion in kidney,True
+5829,Chronic glomerulonephritis with unspecified pathological lesion in kidney,True
+58389,"Nephritis and nephropathy, not specified as acute or chronic, with other specified pathological lesion in kidney",True
+5845,Acute kidney failure with lesion of tubular necrosis,True
+5849,"Acute kidney failure, unspecified",True
+5853,"Chronic kidney disease, Stage III (moderate)",True
+5855,"Chronic kidney disease, Stage V",True
+5856,End stage renal disease,True
+5859,"Chronic kidney disease, unspecified",True
+587,"Renal sclerosis, unspecified",True
+5920,Calculus of kidney,True
+5921,Calculus of ureter,False
+5934,Other ureteric obstruction,False
+5939,Unspecified disorder of kidney and ureter,True
+59654,Neurogenic bladder NOS,False
+5989,"Urethral stricture, unspecified",False
+5990,"Urinary tract infection, site not specified",False
+59960,"Urinary obstruction, unspecified",False
+59969,"Urinary obstruction, not elsewhere classified",False
+59970,"Hematuria, unspecified",False
+59972,Microscopic hematuria,False
+60000,Hypertrophy (benign) of prostate without urinary obstruction and other lower urinary tract symptom (LUTS),False
+60001,Hypertrophy (benign) of prostate with urinary obstruction and other lower urinary tract symptoms (LUTS),False
+60886,Edema of male genital organs,False
+61172,Lump or mass in breast,False
+61650,"Ulceration of vulva, unspecified",True
+6185,Prolapse of vaginal vault after hysterectomy,False
+6186,"Vaginal enterocele, congenital or acquired",False
+6202,Other and unspecified ovarian cyst,False
+6253,Dysmenorrhea,False
+6273,Postmenopausal atrophic vaginitis,False
+6820,Cellulitis and abscess of face,False
+6822,Cellulitis and abscess of trunk,False
+6824,"Cellulitis and abscess of hand, except fingers and thumb",False
+6826,"Cellulitis and abscess of leg, except foot",False
+6827,"Cellulitis and abscess of foot, except toes",False
+6926,Contact dermatitis and other eczema due to plants [except food],False
+6929,"Contact dermatitis and other eczema, unspecified cause",False
+6930,Dermatitis due to drugs and medicines taken internally,False
+6961,Other psoriasis,False
+70400,"Alopecia, unspecified",False
+70703,"Pressure ulcer, lower back",True
+70715,Ulcer of other part of foot,True
+70722,"Pressure ulcer, stage II",True
+70723,"Pressure ulcer, stage III",True
+7102,Sicca syndrome,False
+71535,"Osteoarthrosis, localized, not specified whether primary or secondary, pelvic region and thigh",False
+71536,"Osteoarthrosis, localized, not specified whether primary or secondary, lower leg",False
+71590,"Osteoarthrosis, unspecified whether generalized or localized, site unspecified",False
+71594,"Osteoarthrosis, unspecified whether generalized or localized, hand",False
+71596,"Osteoarthrosis, unspecified whether generalized or localized, lower leg",False
+71650,"Unspecified polyarthropathy or polyarthritis, site unspecified",False
+71690,"Arthropathy, unspecified, site unspecified",False
+71696,"Arthropathy, unspecified, lower leg",False
+71940,"Pain in joint, site unspecified",False
+71941,"Pain in joint, shoulder region",False
+7197,Difficulty in walking,False
+7200,Ankylosing spondylitis,False
+7210,Cervical spondylosis without myelopathy,False
+7213,Lumbosacral spondylosis without myelopathy,False
+7224,Degeneration of cervical intervertebral disc,False
+72252,Degeneration of lumbar or lumbosacral intervertebral disc,False
+72402,"Spinal stenosis, lumbar region, without neurogenic claudication",False
+72403,"Spinal stenosis, lumbar region, with neurogenic claudication",False
+7245,"Backache, unspecified",False
+7260,Adhesive capsulitis of shoulder,False
+72888,Rhabdomyolysis,False
+72889,"Other disorders of muscle, ligament, and fascia",False
+7291,"Myalgia and myositis, unspecified",False
+7295,Pain in limb,False
+72989,Other musculoskeletal symptoms referable to limbs,False
+73010,"Chronic osteomyelitis, site unspecified",True
+73027,"Unspecified osteomyelitis, ankle and foot",False
+7318,Other bone involvement in diseases classified elsewhere,False
+73300,"Osteoporosis, unspecified",False
+73730,"Scoliosis [and kyphoscoliosis], idiopathic",False
+75169,"Other anomalies of gallbladder, bile ducts, and liver",False
+75249,"Other anomalies of cervix, vagina, and external female genitalia",False
+75261,Hypospadias,False
+7530,Renal agenesis and dysgenesis,True
+75310,"Cystic kidney disease, unspecified",True
+75612,Spondylolisthesis,False
+78009,Other alteration of consciousness,False
+7801,Hallucinations,False
+7802,Syncope and collapse,False
+78039,Other convulsions,False
+7804,Dizziness and giddiness,False
+78052,"Insomnia, unspecified",False
+78057,Unspecified sleep apnea,False
+78061,Fever presenting with conditions classified elsewhere,False
+78062,Postprocedural fever,False
+78065,Hypothermia not associated with low environmental temperature,False
+78079,Other malaise and fatigue,False
+78094,Early satiety,False
+78097,Altered mental status,False
+7810,Abnormal involuntary movements,False
+7813,Lack of coordination,False
+78194,Facial weakness,False
+7823,Edema,False
+7824,"Jaundice, unspecified, not of newborn",False
+7830,Anorexia,False
+78321,Loss of weight,False
+7837,Adult failure to thrive,False
+7840,Headache,False
+7842,"Swelling, mass, or lump in head and neck",False
+7843,Aphasia,False
+78442,Dysphonia,False
+78451,Dysarthria,False
+78469,Other symbolic dysfunction,False
+7847,Epistaxis,False
+7850,"Tachycardia, unspecified",False
+7851,Palpitations,False
+7852,Undiagnosed cardiac murmurs,False
+78551,Cardiogenic shock,False
+78552,Septic shock,False
+78605,Shortness of breath,False
+78606,Tachypnea,False
+78609,Other respiratory abnormalities,False
+78652,Painful respiration,False
+78701,Nausea with vomiting,False
+78702,Nausea alone,False
+78720,"Dysphagia, unspecified",False
+78722,"Dysphagia, oropharyngeal phase",False
+78729,Other dysphagia,False
+7873,"Flatulence, eructation, and gas pain",False
+78791,Diarrhea,False
+78820,"Retention of urine, unspecified",False
+78829,Other specified retention of urine,False
+78830,"Urinary incontinence, unspecified",False
+78838,Overflow incontinence,False
+7885,Oliguria and anuria,False
+78900,"Abdominal pain, unspecified site",False
+78909,"Abdominal pain, other specified site",False
+7892,Splenomegaly,False
+78959,Other ascites,False
+79021,Impaired fasting glucose,False
+79022,Impaired glucose tolerance test (oral),False
+79029,Other abnormal glucose,False
+7904,Nonspecific elevation of levels of transaminase or lactic acid dehydrogenase [LDH],False
+7905,Other nonspecific abnormal serum enzyme levels,False
+7906,Other abnormal blood chemistry,False
+7907,Bacteremia,False
+79092,Abnormal coagulation profile,False
+7916,Acetonuria,False
+7919,Other nonspecific findings on examination of urine,False
+79311,Solitary pulmonary nodule,False
+79319,Other nonspecific abnormal finding of lung field,False
+79902,Hypoxemia,False
+7994,Cachexia,False
+8020,Closed fracture of nasal bones,False
+80506,Closed fracture of sixth cervical vertebra,False
+8052,Closed fracture of dorsal [thoracic] vertebra without mention of spinal cord injury,False
+8054,Closed fracture of lumbar vertebra without mention of spinal cord injury,False
+80702,Closed fracture of two ribs,False
+80704,Closed fracture of four ribs,False
+80707,Closed fracture of seven ribs,False
+81201,Closed fracture of surgical neck of humerus,False
+81342,Other closed fractures of distal end of radius (alone),False
+81600,"Closed fracture of phalanx or phalanges of hand, unspecified",False
+82009,Other closed transcervical fracture of neck of femur,False
+82021,Closed fracture of intertrochanteric section of neck of femur,False
+82111,Open fracture of shaft of femur,False
+83908,"Closed dislocation, multiple cervical vertebrae",False
+8449,Sprains and strains of unspecified site of knee and leg,False
+85186,"Other and unspecified cerebral laceration and contusion, without mention of open intracranial wound, with loss of consciousness of unspecified duration",False
+85201,"Subarachnoid hemorrhage following injury without mention of open intracranial wound, with no loss of consciousness",False
+85220,"Subdural hemorrhage following injury without mention of open intracranial wound, unspecified state of consciousness",False
+85221,"Subdural hemorrhage following injury without mention of open intracranial wound, with no loss of consciousness",False
+8600,Traumatic pneumothorax without mention of open wound into thorax,False
+8602,Traumatic hemothorax without mention of open wound into thorax,False
+86100,Unspecified injury of heart without mention of open wound into thorax,False
+86121,Contusion of lung without mention of open wound into thorax,False
+86389,"Injury to other gastrointestinal sites, without mention of open wound into cavity",False
+86401,"Injury to liver without mention of open wound into cavity, hematoma and contusion",False
+86405,"Injury to liver without mention of open wound into cavity laceration, unspecified",False
+86801,"Injury to other intra-abdominal organs without mention of open wound into cavity, adrenal gland",True
+86803,"Injury to other intra-abdominal organs without mention of open wound into cavity, peritoneum",False
+9010,Injury to thoracic aorta,False
+9086,Late effect of certain complications of trauma,False
+9168,"Other and unspecified superficial injury of hip, thigh, leg, and ankle, without mention of infection",False
+92320,Contusion of hand(s),False
+9243,Contusion of toe,False
+9331,Foreign body in larynx,False
+9584,Traumatic shock,False
+9585,Traumatic anuria,False
+9623,Poisoning by insulins and antidiabetic agents,False
+9950,Other anaphylactic reaction,False
+99591,Sepsis,False
+99592,Severe sepsis,False
+99594,Systemic inflammatory response syndrome due to noninfectious process with acute organ dysfunction,False
+99604,Mechanical complication of automatic implantable cardiac defibrillator,False
+9961,"Mechanical complication of other vascular device, implant, and graft",False
+9962,"Mechanical complication of nervous system device, implant, and graft",False
+99657,Mechanical complication due to insulin pump,False
+99674,"Other complications due to other vascular device, implant, and graft",False
+99702,Iatrogenic cerebrovascular infarction or hemorrhage,False
+9971,"Cardiac complications, not elsewhere classified",False
+99731,Ventilator associated pneumonia,False
+99749,Other digestive system complications,False
+99809,"Postoperative shock, other",False
+99811,Hemorrhage complicating a procedure,False
+9982,"Accidental puncture or laceration during a procedure, not elsewhere classified",False
+99830,"Disruption of wound, unspecified",False
+99832,Disruption of external operation (surgical) wound,False
+99859,Other postoperative infection,False
+9986,Persistent postoperative fistula,False
+99931,Other and unspecified infection due to central venous catheter,False
+99932,Bloodstream infection due to central venous catheter,False
+99933,Local infection due to central venous catheter,False
+A047,Enterocolitis due to Clostridium difficile,False
+A0472,"Enterocolitis due to Clostridium difficile, not specified as recurrent",False
+A084,"Viral intestinal infection, unspecified",False
+A408,Other streptococcal sepsis,False
+A4102,Sepsis due to Methicillin resistant Staphylococcus aureus,False
+A4151,Sepsis due to Escherichia coli [E. coli],False
+A4189,Other specified sepsis,False
+A419,"Sepsis, unspecified organism",False
+B009,"Herpesviral infection, unspecified",False
+B181,Chronic viral hepatitis B without delta-agent,True
+B182,Chronic viral hepatitis C,True
+B1920,Unspecified viral hepatitis C without hepatic coma,False
+B20,Human immunodeficiency virus [HIV] disease,False
+B348,Other viral infections of unspecified site,False
+B356,Tinea cruris,False
+B370,Candidal stomatitis,False
+B3749,Other urogenital candidiasis,False
+B379,"Candidiasis, unspecified",False
+B441,Other pulmonary aspergillosis,False
+B59,Pneumocystosis,False
+B952,Enterococcus as the cause of diseases classified elsewhere,False
+B954,Other streptococcus as the cause of diseases classified elsewhere,False
+B9561,Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere,False
+B9562,Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere,False
+B961,Klebsiella pneumoniae [K. pneumoniae] as the cause of diseases classified elsewhere,False
+B9620,Unspecified Escherichia coli [E. coli] as the cause of diseases classified elsewhere,False
+B964,Proteus (mirabilis) (morganii) as the cause of diseases classified elsewhere,False
+B965,Pseudomonas (aeruginosa) (mallei) (pseudomallei) as the cause of diseases classified elsewhere,False
+B966,Bacteroides fragilis [B. fragilis] as the cause of diseases classified elsewhere,False
+B9681,Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere,False
+B9689,Other specified bacterial agents as the cause of diseases classified elsewhere,False
+C029,"Malignant neoplasm of tongue, unspecified",False
+C211,Malignant neoplasm of anal canal,False
+C3401,Malignant neoplasm of right main bronchus,False
+C3402,Malignant neoplasm of left main bronchus,False
+C3490,Malignant neoplasm of unspecified part of unspecified bronchus or lung,False
+C6212,Malignant neoplasm of descended left testis,False
+C6290,"Malignant neoplasm of unspecified testis, unspecified whether descended or undescended",False
+C6292,"Malignant neoplasm of left testis, unspecified whether descended or undescended",False
+C73,Malignant neoplasm of thyroid gland,False
+C786,Secondary malignant neoplasm of retroperitoneum and peritoneum,False
+C7889,Secondary malignant neoplasm of other digestive organs,False
+C7A8,Other malignant neuroendocrine tumors,False
+C7B8,Other secondary neuroendocrine tumors,False
+C9000,Multiple myeloma not having achieved remission,False
+C9110,Chronic lymphocytic leukemia of B-cell type not having achieved remission,True
+C9111,Chronic lymphocytic leukemia of B-cell type in remission,True
+C9202,"Acute myeloblastic leukemia, in relapse",False
+C92Z0,Other myeloid leukemia not having achieved remission,False
+C92Z2,"Other myeloid leukemia, in relapse",False
+C946,"Myelodysplastic disease, not classified",False
+C9590,"Leukemia, unspecified not having achieved remission",False
+D124,Benign neoplasm of descending colon,False
+D1802,Hemangioma of intracranial structures,False
+D329,"Benign neoplasm of meninges, unspecified",False
+D469,"Myelodysplastic syndrome, unspecified",False
+D46Z,Other myelodysplastic syndromes,False
+D471,Chronic myeloproliferative disease,True
+D472,Monoclonal gammopathy,False
+D509,"Iron deficiency anemia, unspecified",False
+D539,"Nutritional anemia, unspecified",False
+D599,"Acquired hemolytic anemia, unspecified",False
+D61818,Other pancytopenia,False
+D62,Acute posthemorrhagic anemia,False
+D630,Anemia in neoplastic disease,False
+D631,Anemia in chronic kidney disease,True
+D638,Anemia in other chronic diseases classified elsewhere,True
+D6481,Anemia due to antineoplastic chemotherapy,False
+D649,"Anemia, unspecified",False
+D684,Acquired coagulation factor deficiency,False
+D688,Other specified coagulation defects,False
+D689,"Coagulation defect, unspecified",False
+D6959,Other secondary thrombocytopenia,False
+D696,"Thrombocytopenia, unspecified",False
+D702,Other drug-induced agranulocytosis,False
+D709,"Neutropenia, unspecified",False
+D721,Eosinophilia,False
+D72819,"Decreased white blood cell count, unspecified",False
+D735,Infarction of spleen,False
+D869,"Sarcoidosis, unspecified",False
+D89813,"Graft-versus-host disease, unspecified",False
+E038,Other specified hypothyroidism,False
+E039,"Hypothyroidism, unspecified",False
+E041,Nontoxic single thyroid nodule,False
+E042,Nontoxic multinodular goiter,False
+E049,"Nontoxic goiter, unspecified",False
+E0520,Thyrotoxicosis with toxic multinodular goiter without thyrotoxic crisis or storm,False
+E0865,Diabetes mellitus due to underlying condition with hyperglycemia,True
+E1010,Type 1 diabetes mellitus with ketoacidosis without coma,True
+E1121,Type 2 diabetes mellitus with diabetic nephropathy,True
+E1122,Type 2 diabetes mellitus with diabetic chronic kidney disease,True
+E1136,Type 2 diabetes mellitus with diabetic cataract,True
+E1140,"Type 2 diabetes mellitus with diabetic neuropathy, unspecified",True
+E1142,Type 2 diabetes mellitus with diabetic polyneuropathy,True
+E1151,Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene,True
+E1152,Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene,True
+E11621,Type 2 diabetes mellitus with foot ulcer,True
+E11622,Type 2 diabetes mellitus with other skin ulcer,True
+E11628,Type 2 diabetes mellitus with other skin complications,True
+E11649,Type 2 diabetes mellitus with hypoglycemia without coma,True
+E1165,Type 2 diabetes mellitus with hyperglycemia,True
+E1169,Type 2 diabetes mellitus with other specified complication,True
+E118,Type 2 diabetes mellitus with unspecified complications,True
+E119,Type 2 diabetes mellitus without complications,True
+E162,"Hypoglycemia, unspecified",False
+E222,Syndrome of inappropriate secretion of antidiuretic hormone,False
+E278,Other specified disorders of adrenal gland,True
+E43,Unspecified severe protein-calorie malnutrition,False
+E46,Unspecified protein-calorie malnutrition,False
+E5112,Wet beriberi,False
+E59,Dietary selenium deficiency,False
+E60,Dietary zinc deficiency,False
+E6601,Morbid (severe) obesity due to excess calories,False
+E669,"Obesity, unspecified",False
+E780,Pure hypercholesterolemia,False
+E7800,"Pure hypercholesterolemia, unspecified",False
+E781,Pure hyperglyceridemia,False
+E785,"Hyperlipidemia, unspecified",False
+E790,Hyperuricemia without signs of inflammatory arthritis and tophaceous disease,False
+E806,Other disorders of bilirubin metabolism,False
+E8120,Other motor vehicle traffic accident involving collision with motor vehicle injuring driver of motor vehicle other than motorcycle,False
+E8150,Other motor vehicle traffic accident involving collision on the highway injuring driver of motor vehicle other than motorcycle,False
+E8339,Other disorders of phosphorus metabolism,False
+E8490,Home accidents,False
+E8495,Street and highway accidents,False
+E8497,Accidents occurring in residential institution,False
+E8498,Accidents occurring in other specified places,False
+E8499,Accidents occurring in unspecified place,False
+E8580,Accidental poisoning by hormones and synthetic substitutes,False
+E860,Dehydration,False
+E861,Hypovolemia,False
+E8654,Accidental poisoning from other specified plants,False
+E870,Hyperosmolality and hypernatremia,False
+E8700,"Accidental cut, puncture, perforation or hemorrhage during surgical operation",False
+E8706,"Accidental cut, puncture, perforation or hemorrhage during heart catheterization",False
+E8708,"Accidental cut, puncture, perforation or hemorrhage during other specified medical care",False
+E871,Hypo-osmolality and hyponatremia,False
+E872,Acidosis,False
+E873,Alkalosis,False
+E874,Mixed disorder of acid-base balance,False
+E875,Hyperkalemia,False
+E876,Hypokalemia,False
+E8768,Other specified misadventures during medical care,False
+E8770,"Fluid overload, unspecified",False
+E8781,"Surgical operation with implant of artificial internal device causing abnormal patient reaction, or later complication,without mention of misadventure at time of operation",False
+E8782,"Surgical operation with anastomosis, bypass, or graft, with natural or artificial tissues used as implant causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation",False
+E8786,"Removal of other organ (partial) (total) causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation",False
+E8788,"Other specified surgical operations and procedures causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation",False
+E8790,"Cardiac catheterization as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at time of procedure",False
+E8798,"Other specified procedures as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at time of procedure",False
+E8809,"Other disorders of plasma-protein metabolism, not elsewhere classified",False
+E883,Tumor lysis syndrome,False
+E8844,Accidental fall from bed,False
+E8859,"Fall from other slipping, tripping, or stumbling",False
+E887,"Fracture, cause unspecified",False
+E8881,Metabolic syndrome,False
+E8889,Other specified metabolic disorders,False
+E9063,Bite of other animal except arthropod,False
+E912,Inhalation and ingestion of other object causing obstruction of respiratory tract or suffocation,False
+E9289,Unspecified accident,False
+E9290,Late effects of motor vehicle accident,False
+E9319,Other and unspecified anti-infectives causing adverse effects in therapeutic use,False
+E9320,Adrenal cortical steroids causing adverse effects in therapeutic use,True
+E9331,Antineoplastic and immunosuppressive drugs causing adverse effects in therapeutic use,False
+E9342,Anticoagulants causing adverse effects in therapeutic use,False
+E9347,Natural blood and blood products causing adverse effects in therapeutic use,False
+E9348,Other agents affecting blood constituents causing adverse effects in therapeutic use,False
+E9352,Other opiates and related narcotics causing adverse effects in therapeutic use,False
+E9353,Salicylates causing adverse effects in therapeutic use,False
+E9358,Other specified analgesics and antipyretics causing adverse effects in therapeutic use,False
+E9383,Intravenous anesthetics causing adverse effects in therapeutic use,False
+E9393,"Other antipsychotics, neuroleptics, and major tranquilizers causing adverse effects in therapeutic use",False
+E9444,Other diuretics causing adverse effects in therapeutic use,False
+E9478,Other drugs and medicinal substances causing adverse effects in therapeutic use,False
+E9600,Unarmed fight or brawl,False
+F0390,Unspecified dementia without behavioral disturbance,False
+F05,Delirium due to known physiological condition,False
+F09,Unspecified mental disorder due to known physiological condition,False
+F1010,"Alcohol abuse, uncomplicated",False
+F1011,"Alcohol abuse, in remission",False
+F10129,"Alcohol abuse with intoxication, unspecified",False
+F1019,Alcohol abuse with unspecified alcohol-induced disorder,False
+F1020,"Alcohol dependence, uncomplicated",False
+F1021,"Alcohol dependence, in remission",False
+F10229,"Alcohol dependence with intoxication, unspecified",False
+F10239,"Alcohol dependence with withdrawal, unspecified",False
+F10251,Alcohol dependence with alcohol-induced psychotic disorder with hallucinations,False
+F1099,"Alcohol use, unspecified with unspecified alcohol-induced disorder",False
+F1110,"Opioid abuse, uncomplicated",False
+F1210,"Cannabis abuse, uncomplicated",False
+F1220,"Cannabis dependence, uncomplicated",False
+F1290,"Cannabis use, unspecified, uncomplicated",False
+F1410,"Cocaine abuse, uncomplicated",False
+F1490,"Cocaine use, unspecified, uncomplicated",False
+F17200,"Nicotine dependence, unspecified, uncomplicated",False
+F17210,"Nicotine dependence, cigarettes, uncomplicated",False
+F1910,"Other psychoactive substance abuse, uncomplicated",False
+F1994,"Other psychoactive substance use, unspecified with psychoactive substance-induced mood disorder",False
+F200,Paranoid schizophrenia,False
+F209,"Schizophrenia, unspecified",False
+F259,"Schizoaffective disorder, unspecified",False
+F28,Other psychotic disorder not due to a substance or known physiological condition,False
+F29,Unspecified psychosis not due to a substance or known physiological condition,False
+F309,"Manic episode, unspecified",False
+F319,"Bipolar disorder, unspecified",False
+F323,"Major depressive disorder, single episode, severe with psychotic features",False
+F325,"Major depressive disorder, single episode, in full remission",False
+F329,"Major depressive disorder, single episode, unspecified",False
+F3340,"Major depressive disorder, recurrent, in remission, unspecified",False
+F39,Unspecified mood [affective] disorder,False
+F419,"Anxiety disorder, unspecified",False
+F4310,"Post-traumatic stress disorder, unspecified",False
+F4329,Adjustment disorder with other symptoms,False
+F447,Conversion disorder with mixed symptom presentation,False
+F449,"Dissociative and conversion disorder, unspecified",False
+F5001,"Anorexia nervosa, restricting type",False
+F514,Sleep terrors [night terrors],False
+F603,Borderline personality disorder,False
+G1221,Amyotrophic lateral sclerosis,False
+G3109,Other frontotemporal dementia,False
+G3184,"Mild cognitive impairment, so stated",False
+G40901,"Epilepsy, unspecified, not intractable, with status epilepticus",False
+G40909,"Epilepsy, unspecified, not intractable, without status epilepticus",False
+G43109,"Migraine with aura, not intractable, without status migrainosus",False
+G43909,"Migraine, unspecified, not intractable, without status migrainosus",False
+G44209,"Tension-type headache, unspecified, not intractable",False
+G4700,"Insomnia, unspecified",False
+G4733,Obstructive sleep apnea (adult) (pediatric),False
+G629,"Polyneuropathy, unspecified",False
+G8191,"Hemiplegia, unspecified affecting right dominant side",False
+G8194,"Hemiplegia, unspecified affecting left nondominant side",False
+G8929,Other chronic pain,True
+G893,Neoplasm related pain (acute) (chronic),True
+G92,Toxic encephalopathy,False
+G931,"Anoxic brain damage, not elsewhere classified",False
+G9340,"Encephalopathy, unspecified",False
+G935,Compression of brain,False
+G936,Cerebral edema,False
+H04123,Dry eye syndrome of bilateral lacrimal glands,False
+H1133,"Conjunctival hemorrhage, bilateral",False
+H269,Unspecified cataract,False
+H34239,"Retinal artery branch occlusion, unspecified eye",False
+H3530,Unspecified macular degeneration,False
+H409,Unspecified glaucoma,False
+H53143,"Visual discomfort, bilateral",False
+H53462,"Homonymous bilateral field defects, left side",False
+H540,"Blindness, both eyes",False
+H548,"Legal blindness, as defined in USA",False
+H6120,"Impacted cerumen, unspecified ear",False
+H8110,"Benign paroxysmal vertigo, unspecified ear",False
+I071,Rheumatic tricuspid insufficiency,False
+I080,Rheumatic disorders of both mitral and aortic valves,False
+I081,Rheumatic disorders of both mitral and tricuspid valves,False
+I082,Rheumatic disorders of both aortic and tricuspid valves,False
+I10,Essential (primary) hypertension,True
+I110,Hypertensive heart disease with heart failure,True
+I120,Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease,True
+I129,"Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",True
+I130,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",True
+I132,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease",True
+I214,Non-ST elevation (NSTEMI) myocardial infarction,False
+I248,Other forms of acute ischemic heart disease,False
+I2510,Atherosclerotic heart disease of native coronary artery without angina pectoris,False
+I25110,Atherosclerotic heart disease of native coronary artery with unstable angina pectoris,False
+I25118,Atherosclerotic heart disease of native coronary artery with other forms of angina pectoris,False
+I25119,Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris,False
+I252,Old myocardial infarction,False
+I255,Ischemic cardiomyopathy,False
+I2582,Chronic total occlusion of coronary artery,True
+I2602,Saddle embolus of pulmonary artery with acute cor pulmonale,False
+I2699,Other pulmonary embolism without acute cor pulmonale,False
+I272,Other secondary pulmonary hypertension,True
+I2720,"Pulmonary hypertension, unspecified",True
+I308,Other forms of acute pericarditis,False
+I309,"Acute pericarditis, unspecified",False
+I313,Pericardial effusion (noninflammatory),False
+I314,Cardiac tamponade,False
+I319,"Disease of pericardium, unspecified",False
+I330,Acute and subacute infective endocarditis,False
+I340,Nonrheumatic mitral (valve) insufficiency,False
+I350,Nonrheumatic aortic (valve) stenosis,False
+I361,Nonrheumatic tricuspid (valve) insufficiency,False
+I420,Dilated cardiomyopathy,False
+I427,Cardiomyopathy due to drug and external agent,False
+I428,Other cardiomyopathies,False
+I447,"Left bundle-branch block, unspecified",False
+I4581,Long QT syndrome,False
+I462,Cardiac arrest due to underlying cardiac condition,False
+I471,Supraventricular tachycardia,False
+I472,Ventricular tachycardia,False
+I480,Paroxysmal atrial fibrillation,False
+I481,Persistent atrial fibrillation,False
+I482,Chronic atrial fibrillation,True
+I4891,Unspecified atrial fibrillation,False
+I4892,Unspecified atrial flutter,False
+I493,Ventricular premature depolarization,False
+I495,Sick sinus syndrome,False
+I5021,Acute systolic (congestive) heart failure,True
+I5022,Chronic systolic (congestive) heart failure,True
+I5023,Acute on chronic systolic (congestive) heart failure,True
+I5031,Acute diastolic (congestive) heart failure,True
+I5032,Chronic diastolic (congestive) heart failure,True
+I5033,Acute on chronic diastolic (congestive) heart failure,True
+I5042,Chronic combined systolic (congestive) and diastolic (congestive) heart failure,True
+I5043,Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure,True
+I509,"Heart failure, unspecified",True
+I5181,Takotsubo syndrome,False
+I6032,Nontraumatic subarachnoid hemorrhage from left posterior communicating artery,False
+I6340,Cerebral infarction due to embolism of unspecified cerebral artery,False
+I6521,Occlusion and stenosis of right carotid artery,False
+I6522,Occlusion and stenosis of left carotid artery,False
+I671,"Cerebral aneurysm, nonruptured",False
+I69322,Dysarthria following cerebral infarction,False
+I69344,Monoplegia of lower limb following cerebral infarction affecting left non-dominant side,False
+I69351,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side,False
+I69354,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side,False
+I69391,Dysphagia following cerebral infarction,False
+I69392,Facial weakness following cerebral infarction,False
+I69398,Other sequelae of cerebral infarction,False
+I69893,Ataxia following other cerebrovascular disease,False
+I701,Atherosclerosis of renal artery,True
+I70262,"Atherosclerosis of native arteries of extremities with gangrene, left leg",False
+I7102,Dissection of abdominal aorta,False
+I714,"Abdominal aortic aneurysm, without rupture",False
+I724,Aneurysm of artery of lower extremity,False
+I739,"Peripheral vascular disease, unspecified",False
+I7789,Other specified disorders of arteries and arterioles,False
+I81,Portal vein thrombosis,False
+I82401,Acute embolism and thrombosis of unspecified deep veins of right lower extremity,False
+I82412,Acute embolism and thrombosis of left femoral vein,False
+I82422,Acute embolism and thrombosis of left iliac vein,False
+I82432,Acute embolism and thrombosis of left popliteal vein,False
+I82612,Acute embolism and thrombosis of superficial veins of left upper extremity,False
+I82621,Acute embolism and thrombosis of deep veins of right upper extremity,False
+I82622,Acute embolism and thrombosis of deep veins of left upper extremity,False
+I8510,Secondary esophageal varices without bleeding,False
+I8511,Secondary esophageal varices with bleeding,False
+I871,Compression of vein,False
+I951,Orthostatic hypotension,False
+I9581,Postprocedural hypotension,False
+I9589,Other hypotension,False
+I959,"Hypotension, unspecified",False
+I97131,Postprocedural heart failure following other surgery,True
+I9751,Accidental puncture and laceration of a circulatory system organ or structure during a circulatory system procedure,False
+I9752,Accidental puncture and laceration of a circulatory system organ or structure during other procedure,False
+I97610,Postprocedural hemorrhage of a circulatory system organ or structure following a cardiac catheterization,False
+I97618,Postprocedural hemorrhage of a circulatory system organ or structure following other circulatory system procedure,False
+I9789,"Other postprocedural complications and disorders of the circulatory system, not elsewhere classified",False
+J15211,Pneumonia due to Methicillin susceptible Staphylococcus aureus,False
+J159,Unspecified bacterial pneumonia,False
+J189,"Pneumonia, unspecified organism",False
+J208,Acute bronchitis due to other specified organisms,False
+J309,"Allergic rhinitis, unspecified",False
+J398,Other specified diseases of upper respiratory tract,False
+J441,Chronic obstructive pulmonary disease with (acute) exacerbation,True
+J449,"Chronic obstructive pulmonary disease, unspecified",True
+J45909,"Unspecified asthma, uncomplicated",True
+J60,Coalworker's pneumoconiosis,False
+J690,Pneumonitis due to inhalation of food and vomit,False
+J810,Acute pulmonary edema,False
+J811,Chronic pulmonary edema,True
+J90,"Pleural effusion, not elsewhere classified",False
+J910,Malignant pleural effusion,False
+J918,Pleural effusion in other conditions classified elsewhere,False
+J942,Hemothorax,False
+J952,Acute pulmonary insufficiency following nonthoracic surgery,False
+J95811,Postprocedural pneumothorax,False
+J95851,Ventilator associated pneumonia,False
+J9600,"Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",False
+J9601,Acute respiratory failure with hypoxia,False
+J9610,"Chronic respiratory failure, unspecified whether with hypoxia or hypercapnia",True
+J9621,Acute and chronic respiratory failure with hypoxia,True
+J9622,Acute and chronic respiratory failure with hypercapnia,True
+J9690,"Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia",False
+J9691,"Respiratory failure, unspecified with hypoxia",False
+J9809,"Other diseases of bronchus, not elsewhere classified",False
+J9811,Atelectasis,False
+K047,Periapical abscess without sinus,False
+K209,"Esophagitis, unspecified",False
+K219,Gastro-esophageal reflux disease without esophagitis,False
+K222,Esophageal obstruction,False
+K2270,Barrett's esophagus without dysplasia,False
+K255,Chronic or unspecified gastric ulcer with perforation,True
+K259,"Gastric ulcer, unspecified as acute or chronic, without hemorrhage or perforation",True
+K264,Chronic or unspecified duodenal ulcer with hemorrhage,True
+K265,Chronic or unspecified duodenal ulcer with perforation,True
+K284,Chronic or unspecified gastrojejunal ulcer with hemorrhage,True
+K289,"Gastrojejunal ulcer, unspecified as acute or chronic, without hemorrhage or perforation",True
+K2960,Other gastritis without bleeding,False
+K311,Adult hypertrophic pyloric stenosis,False
+K316,Fistula of stomach and duodenum,False
+K3189,Other diseases of stomach and duodenum,False
+K3580,Unspecified acute appendicitis,False
+K449,Diaphragmatic hernia without obstruction or gangrene,False
+K5190,"Ulcerative colitis, unspecified, without complications",True
+K521,Toxic gastroenteritis and colitis,False
+K565,Intestinal adhesions [bands] with obstruction (postinfection),False
+K5660,Unspecified intestinal obstruction,False
+K56600,"Partial intestinal obstruction, unspecified as to cause",False
+K567,"Ileus, unspecified",False
+K5730,Diverticulosis of large intestine without perforation or abscess without bleeding,False
+K5790,"Diverticulosis of intestine, part unspecified, without perforation or abscess without bleeding",False
+K5791,"Diverticulosis of intestine, part unspecified, without perforation or abscess with bleeding",False
+K5900,"Constipation, unspecified",False
+K5903,Drug induced constipation,False
+K625,Hemorrhage of anus and rectum,False
+K635,Polyp of colon,False
+K6389,Other specified diseases of intestine,False
+K648,Other hemorrhoids,False
+K649,Unspecified hemorrhoids,False
+K659,"Peritonitis, unspecified",False
+K660,Peritoneal adhesions (postprocedural) (postinfection),False
+K661,Hemoperitoneum,False
+K7010,Alcoholic hepatitis without ascites,False
+K7011,Alcoholic hepatitis with ascites,False
+K7030,Alcoholic cirrhosis of liver without ascites,True
+K7031,Alcoholic cirrhosis of liver with ascites,True
+K7040,Alcoholic hepatic failure without coma,False
+K7200,Acute and subacute hepatic failure without coma,False
+K7201,Acute and subacute hepatic failure with coma,False
+K7290,"Hepatic failure, unspecified without coma",False
+K7460,Unspecified cirrhosis of liver,True
+K7469,Other cirrhosis of liver,True
+K7581,Nonalcoholic steatohepatitis (NASH),False
+K766,Portal hypertension,True
+K767,Hepatorenal syndrome,True
+K7681,Hepatopulmonary syndrome,False
+K8020,Calculus of gallbladder without cholecystitis without obstruction,False
+K8520,Alcohol induced acute pancreatitis without necrosis or infection,False
+K859,"Acute pancreatitis, unspecified",False
+K860,Alcohol-induced chronic pancreatitis,True
+K861,Other chronic pancreatitis,True
+K921,Melena,False
+K922,"Gastrointestinal hemorrhage, unspecified",False
+K9589,Other complications of other bariatric procedure,False
+L03114,Cellulitis of left upper limb,False
+L03116,Cellulitis of left lower limb,False
+L03311,Cellulitis of abdominal wall,False
+L0591,Pilonidal cyst without abscess,False
+L271,Localized skin eruption due to drugs and medicaments taken internally,False
+L281,Prurigo nodularis,False
+L299,"Pruritus, unspecified",False
+L409,"Psoriasis, unspecified",False
+L570,Actinic keratosis,False
+L723,Sebaceous cyst,False
+L851,Acquired keratosis [keratoderma] palmaris et plantaris,False
+L853,Xerosis cutis,False
+L89899,"Pressure ulcer of other site, unspecified stage",True
+L930,Discoid lupus erythematosus,False
+L97229,Non-pressure chronic ulcer of left calf with unspecified severity,True
+L97419,Non-pressure chronic ulcer of right heel and midfoot with unspecified severity,True
+L97429,Non-pressure chronic ulcer of left heel and midfoot with unspecified severity,True
+L97511,Non-pressure chronic ulcer of other part of right foot limited to breakdown of skin,True
+L97514,Non-pressure chronic ulcer of other part of right foot with necrosis of bone,True
+L97519,Non-pressure chronic ulcer of other part of right foot with unspecified severity,True
+L97523,Non-pressure chronic ulcer of other part of left foot with necrosis of muscle,True
+L97529,Non-pressure chronic ulcer of other part of left foot with unspecified severity,True
+M1000,"Idiopathic gout, unspecified site",False
+M109,"Gout, unspecified",False
+M160,Bilateral primary osteoarthritis of hip,False
+M1712,"Unilateral primary osteoarthritis, left knee",False
+M179,"Osteoarthritis of knee, unspecified",False
+M19011,"Primary osteoarthritis, right shoulder",False
+M19012,"Primary osteoarthritis, left shoulder",False
+M19019,"Primary osteoarthritis, unspecified shoulder",False
+M19072,"Primary osteoarthritis, left ankle and foot",False
+M1990,"Unspecified osteoarthritis, unspecified site",False
+M25511,Pain in right shoulder,False
+M25512,Pain in left shoulder,False
+M25519,Pain in unspecified shoulder,False
+M3500,"Sicca syndrome, unspecified",False
+M351,Other overlap syndromes,False
+M40209,"Unspecified kyphosis, site unspecified",False
+M47817,"Spondylosis without myelopathy or radiculopathy, lumbosacral region",False
+M47818,"Spondylosis without myelopathy or radiculopathy, sacral and sacrococcygeal region",False
+M4854XA,"Collapsed vertebra, not elsewhere classified, thoracic region, initial encounter for fracture",False
+M4856XA,"Collapsed vertebra, not elsewhere classified, lumbar region, initial encounter for fracture",False
+M5030,"Other cervical disc degeneration, unspecified cervical region",False
+M533,"Sacrococcygeal disorders, not elsewhere classified",False
+M542,Cervicalgia,False
+M5430,"Sciatica, unspecified side",False
+M545,Low back pain,False
+M5489,Other dorsalgia,False
+M549,"Dorsalgia, unspecified",False
+M7071,"Other bursitis of hip, right hip",False
+M719,"Bursopathy, unspecified",False
+M720,Palmar fascial fibromatosis [Dupuytren],False
+M726,Necrotizing fasciitis,False
+M797,Fibromyalgia,False
+M7981,Nontraumatic hematoma of soft tissue,False
+M7989,Other specified soft tissue disorders,False
+M8008XA,"Age-related osteoporosis with current pathological fracture, vertebra(e), initial encounter for fracture",False
+M810,Age-related osteoporosis without current pathological fracture,False
+M86171,"Other acute osteomyelitis, right ankle and foot",False
+M940,Chondrocostal junction syndrome [Tietze],False
+M96831,Postprocedural hemorrhage of a musculoskeletal structure following other procedure,False
+N10,Acute pyelonephritis,False
+N12,"Tubulo-interstitial nephritis, not specified as acute or chronic",True
+N141,"Nephropathy induced by other drugs, medicaments and biological substances",False
+N170,Acute kidney failure with tubular necrosis,True
+N179,"Acute kidney failure, unspecified",True
+N183,"Chronic kidney disease, stage 3 (moderate)",True
+N184,"Chronic kidney disease, stage 4 (severe)",True
+N186,End stage renal disease,True
+N189,"Chronic kidney disease, unspecified",True
+N200,Calculus of kidney,True
+N281,"Cyst of kidney, acquired",True
+N319,"Neuromuscular dysfunction of bladder, unspecified",False
+N390,"Urinary tract infection, site not specified",False
+N400,Benign prostatic hyperplasia without lower urinary tract symptoms,False
+N401,Benign prostatic hyperplasia with lower urinary tract symptoms,False
+Q620,Congenital hydronephrosis,False
+Q6432,Congenital stricture of urethra,False
+R000,"Tachycardia, unspecified",False
+R001,"Bradycardia, unspecified",False
+R002,Palpitations,False
+R042,Hemoptysis,False
+R0789,Other chest pain,False
+R079,"Chest pain, unspecified",False
+R0902,Hypoxemia,False
+R1012,Left upper quadrant pain,False
+R1013,Epigastric pain,False
+R1030,"Lower abdominal pain, unspecified",False
+R1084,Generalized abdominal pain,False
+R109,Unspecified abdominal pain,False
+R112,"Nausea with vomiting, unspecified",False
+R12,Heartburn,False
+R1310,"Dysphagia, unspecified",False
+R1312,"Dysphagia, oropharyngeal phase",False
+R1319,Other dysphagia,False
+R141,Gas pain,False
+R159,Full incontinence of feces,False
+R161,"Splenomegaly, not elsewhere classified",False
+R188,Other ascites,False
+R197,"Diarrhea, unspecified",False
+R200,Anesthesia of skin,False
+R21,Rash and other nonspecific skin eruption,False
+R2232,"Localized swelling, mass and lump, left upper limb",False
+R2240,"Localized swelling, mass and lump, unspecified lower limb",False
+R2681,Unsteadiness on feet,False
+R300,Dysuria,False
+R310,Gross hematuria,False
+R319,"Hematuria, unspecified",False
+R339,"Retention of urine, unspecified",False
+R34,Anuria and oliguria,False
+R3911,Hesitancy of micturition,False
+R4020,Unspecified coma,False
+R410,"Disorientation, unspecified",False
+R4182,"Altered mental status, unspecified",False
+R45851,Suicidal ideations,False
+R4701,Aphasia,False
+R488,Other symbolic dysfunctions,False
+R490,Dysphonia,False
+R5081,Fever presenting with conditions classified elsewhere,False
+R5084,Febrile nonhemolytic transfusion reaction,False
+R509,"Fever, unspecified",False
+R51,Headache,False
+R5381,Other malaise,False
+R5383,Other fatigue,False
+R55,Syncope and collapse,False
+R569,Unspecified convulsions,False
+R570,Cardiogenic shock,False
+R571,Hypovolemic shock,False
+R578,Other shock,False
+R600,Localized edema,False
+R61,Generalized hyperhidrosis,False
+R627,Adult failure to thrive,False
+R634,Abnormal weight loss,False
+R638,Other symptoms and signs concerning food and fluid intake,False
+R64,Cachexia,False
+R6520,Severe sepsis without septic shock,False
+R6521,Severe sepsis with septic shock,False
+R680,"Hypothermia, not associated with low environmental temperature",False
+R740,Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [LDH],False
+R748,Abnormal levels of other serum enzymes,False
+R7881,Bacteremia,False
+R791,Abnormal coagulation profile,False
+R7989,Other specified abnormal findings of blood chemistry,False
+R823,Hemoglobinuria,False
+R918,Other nonspecific abnormal finding of lung field,False
+S0003XA,"Contusion of scalp, initial encounter",False
+S0262XA,"Fracture of subcondylar process of mandible, initial encounter for closed fracture",False
+S030XXA,"Dislocation of jaw, initial encounter",False
+S06357A,"Traumatic hemorrhage of left cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, initial encounter",False
+S065X7A,"Traumatic subdural hemorrhage with loss of consciousness of any duration with death due to brain injury before regaining consciousness, initial encounter",False
+S066X0A,"Traumatic subarachnoid hemorrhage without loss of consciousness, initial encounter",False
+S0990XA,"Unspecified injury of head, initial encounter",False
+S12600A,"Unspecified displaced fracture of seventh cervical vertebra, initial encounter for closed fracture",False
+S20221A,"Contusion of right back wall of thorax, initial encounter",False
+S20222A,"Contusion of left back wall of thorax, initial encounter",False
+S22049A,"Unspecified fracture of fourth thoracic vertebra, initial encounter for closed fracture",False
+S22059A,"Unspecified fracture of T5-T6 vertebra, initial encounter for closed fracture",False
+S22068A,"Other fracture of T7-T8 thoracic vertebra, initial encounter for closed fracture",False
+S22069A,"Unspecified fracture of T7-T8 vertebra, initial encounter for closed fracture",False
+S2232XA,"Fracture of one rib, left side, initial encounter for closed fracture",False
+S2242XA,"Multiple fractures of ribs, left side, initial encounter for closed fracture",False
+S2243XA,"Multiple fractures of ribs, bilateral, initial encounter for closed fracture",False
+S240XXA,"Concussion and edema of thoracic spinal cord, initial encounter",False
+S25512A,"Laceration of intercostal blood vessels, left side, initial encounter",False
+S271XXA,"Traumatic hemothorax, initial encounter",False
+S32029A,"Unspecified fracture of second lumbar vertebra, initial encounter for closed fracture",False
+S36892A,"Contusion of other intra-abdominal organs, initial encounter",False
+S3730XA,"Unspecified injury of urethra, initial encounter",False
+S40021A,"Contusion of right upper arm, initial encounter",False
+S40022A,"Contusion of left upper arm, initial encounter",False
+S42291D,"Other displaced fracture of upper end of right humerus, subsequent encounter for fracture with routine healing",False
+S4992XA,"Unspecified injury of left shoulder and upper arm, initial encounter",False
+S72145A,"Nondisplaced intertrochanteric fracture of left femur, initial encounter for closed fracture",False
+S79912A,"Unspecified injury of left hip, initial encounter",False
+S8011XA,"Contusion of right lower leg, initial encounter",False
+S8012XA,"Contusion of left lower leg, initial encounter",False
+S82251A,"Displaced comminuted fracture of shaft of right tibia, initial encounter for closed fracture",False
+S9032XA,"Contusion of left foot, initial encounter",False
+T17920A,"Food in respiratory tract, part unspecified causing asphyxiation, initial encounter",False
+T17990A,"Other foreign object in respiratory tract, part unspecified in causing asphyxiation, initial encounter",False
+T360X5A,"Adverse effect of penicillins, initial encounter",False
+T361X5A,"Adverse effect of cephalosporins and other beta-lactam antibiotics, initial encounter",False
+T370X5A,"Adverse effect of sulfonamides, initial encounter",False
+T383X1A,"Poisoning by insulin and oral hypoglycemic [antidiabetic] drugs, accidental (unintentional), initial encounter",False
+T383X6A,"Underdosing of insulin and oral hypoglycemic [antidiabetic] drugs, initial encounter",False
+T402X5A,"Adverse effect of other opioids, initial encounter",False
+T4275XA,"Adverse effect of unspecified antiepileptic and sedative-hypnotic drugs, initial encounter",False
+T43505S,"Adverse effect of unspecified antipsychotics and neuroleptics, sequela",False
+T451X5A,"Adverse effect of antineoplastic and immunosuppressive drugs, initial encounter",False
+T45515A,"Adverse effect of anticoagulants, initial encounter",False
+T465X5A,"Adverse effect of other antihypertensive drugs, initial encounter",False
+T473X6A,"Underdosing of saline and osmotic laxatives, initial encounter",False
+T501X5A,"Adverse effect of loop [high-ceiling] diuretics, initial encounter",False
+T504X5A,"Adverse effect of drugs affecting uric acid metabolism, initial encounter",False
+T508X5A,"Adverse effect of diagnostic agents, initial encounter",False
+T80219A,"Unspecified infection due to central venous catheter, initial encounter",False
+T8089XA,"Other complications following infusion, transfusion and therapeutic injection, initial encounter",False
+T8119XA,"Other postprocedural shock, initial encounter",False
+T8131XA,"Disruption of external operation (surgical) wound, not elsewhere classified, initial encounter",False
+T814XXA,"Infection following a procedure, initial encounter",False
+T81718A,"Complication of other artery following a procedure, not elsewhere classified, initial encounter",False
+T8242XA,"Displacement of vascular dialysis catheter, initial encounter",False
+T8249XA,"Other complication of vascular dialysis catheter, initial encounter",False
+T827XXA,"Infection and inflammatory reaction due to other cardiac and vascular devices, implants and grafts, initial encounter",False
+T82868A,"Thrombosis due to vascular prosthetic devices, implants and grafts, initial encounter",False
+T8359XA,"Infection and inflammatory reaction due to prosthetic device, implant and graft in urinary system, initial encounter",False
+T85694A,"Other mechanical complication of insulin pump, initial encounter",False
+V0179,Contact with or exposure to other viral diseases,False
+V0481,Need for prophylactic vaccination and inoculation against influenza,False
+V08,Asymptomatic human immunodeficiency virus [HIV] infection status,False
+V090,Pedestrian injured in nontraffic accident involving other and unspecified motor vehicles,False
+V1001,Personal history of malignant neoplasm of tongue,False
+V1005,Personal history of malignant neoplasm of large intestine,False
+V1006,"Personal history of malignant neoplasm of rectum, rectosigmoid junction, and anus",False
+V1009,Personal history of malignant neoplasm of other gastrointestinal tract,False
+V1011,Personal history of malignant neoplasm of bronchus and lung,False
+V103,Person boarding or alighting a pedal cycle injured in collision with pedestrian or animal,False
+V1041,Personal history of malignant neoplasm of cervix uteri,False
+V1042,Personal history of malignant neoplasm of other parts of uterus,False
+V1046,Personal history of malignant neoplasm of prostate,False
+V1052,Personal history of malignant neoplasm of kidney,True
+V1072,Personal history of hodgkin's disease,False
+V1079,Personal history of other lymphatic and hematopoietic neoplasms,False
+V1082,Personal history of malignant melanoma of skin,False
+V1083,Personal history of other malignant neoplasm of skin,False
+V113,Person boarding or alighting a pedal cycle injured in collision with other pedal cycle,False
+V1202,Personal history of poliomyelitis,False
+V1204,Personal history of Methicillin resistant Staphylococcus aureus,False
+V1253,Personal history of sudden cardiac arrest,False
+V1254,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",False
+V1255,Personal history of pulmonary embolism,False
+V1261,Personal history of pneumonia (recurrent),False
+V1271,Personal history of peptic ulcer disease,True
+V1272,Personal history of colonic polyps,False
+V1279,Personal history of other diseases of digestive system,False
+V1301,Personal history of urinary calculi,False
+V1302,"Personal history, urinary (tract) infection",False
+V1351,Personal history of pathologic fracture,False
+V140,Pedal cycle driver injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V141,Pedal cycle passenger injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V151,Pedal cycle passenger injured in collision with railway train or railway vehicle in nontraffic accident,False
+V153,Person boarding or alighting a pedal cycle injured in collision with railway train or railway vehicle,False
+V1551,Personal history of traumatic fracture,False
+V1552,Personal history of traumatic brain injury,False
+V1581,"Personal history of noncompliance with medical treatment, presenting hazards to health",False
+V1582,Personal history of tobacco use,False
+V1588,History of fall,False
+V160,Pedal cycle driver injured in collision with other nonmotor vehicle in nontraffic accident,False
+V161,Pedal cycle passenger injured in collision with other nonmotor vehicle in nontraffic accident,False
+V163,Person boarding or alighting a pedal cycle injured in collision with other nonmotor vehicle in nontraffic accident,False
+V1642,Family history of malignant neoplasm of prostate,False
+V168,Family history of other specified malignant neoplasm,False
+V169,Unspecified pedal cyclist injured in collision with other nonmotor vehicle in traffic accident,False
+V173,Person boarding or alighting a pedal cycle injured in collision with fixed or stationary object,False
+V180,Pedal cycle driver injured in noncollision transport accident in nontraffic accident,False
+V270XXA,"Motorcycle driver injured in collision with fixed or stationary object in nontraffic accident, initial encounter",False
+V422,Person on outside of car injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,False
+V4281,Bone marrow replaced by transplant,False
+V431,"Car passenger injured in collision with car, pick-up truck or van in nontraffic accident",False
+V4364,Car passenger injured in collision with van in traffic accident,False
+V4365,Knee joint replacement,False
+V441,Car passenger injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V443,Unspecified car occupant injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V446,Car passenger injured in collision with heavy transport vehicle or bus in traffic accident,False
+V4501,Cardiac pacemaker in situ,False
+V4502,Automatic implantable cardiac defibrillator in situ,False
+V4511,Renal dialysis status,True
+V4512,Noncompliance with renal dialysis,True
+V453,Unspecified car occupant injured in collision with railway train or railway vehicle in nontraffic accident,False
+V454,Person boarding or alighting a car injured in collision with railway train or railway vehicle,False
+V4561,Cataract extraction status,False
+V4571,Acquired absence of breast and nipple,False
+V4572,Acquired absence of intestine (large) (small),False
+V4577,"Acquired absence of organ, genital organs",False
+V4579,Other acquired absence of organ,False
+V4581,Aortocoronary bypass status,False
+V4582,Percutaneous transluminal coronary angioplasty status,False
+V4586,Bariatric surgery status,False
+V4589,Other postprocedural status,False
+V4611,"Dependence on respirator, status",False
+V462,Person on outside of car injured in collision with other nonmotor vehicle in nontraffic accident,False
+V4972,Other toe(s) amputation status,False
+V4986,Do not resuscitate status,False
+V4987,Physical restraints status,False
+V499XXA,"Car occupant (driver) (passenger) injured in unspecified traffic accident, initial encounter",False
+V5331,Fitting and adjustment of cardiac pacemaker,False
+V552,Person on outside of pick-up truck or van injured in collision with railway train or railway vehicle in nontraffic accident,False
+V5811,Encounter for antineoplastic chemotherapy,False
+V5832,Encounter for removal of sutures,False
+V5861,Long-term (current) use of anticoagulants,False
+V5863,Long-term (current) use of antiplatelet/antithrombotic,False
+V5866,Long-term (current) use of aspirin,False
+V5867,Long-term (current) use of insulin,False
+V600,Driver of heavy transport vehicle injured in collision with pedestrian or animal in nontraffic accident,False
+V620,Driver of heavy transport vehicle injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,False
+V6284,Suicidal ideation,False
+V6402,Vaccination not carried out because of chronic illness or condition,True
+V641,Passenger in heavy transport vehicle injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V643,Unspecified occupant of heavy transport vehicle injured in collision with heavy transport vehicle or bus in nontraffic accident,False
+V6441,Laparoscopic surgical procedure converted to open procedure,False
+V667,Person on outside of heavy transport vehicle injured in collision with other nonmotor vehicle in traffic accident,False
+V707,Person on outside of bus injured in collision with pedestrian or animal in traffic accident,False
+V7283,Other specified pre-operative examination,False
+V851,Passenger of special construction vehicle injured in traffic accident,False
+V8521,"Body Mass Index 25.0-25.9, adult",False
+V8523,"Body Mass Index 27.0-27.9, adult",False
+V8531,"Body Mass Index 31.0-31.9, adult",False
+V8532,"Body Mass Index 32.0-32.9, adult",False
+V8533,"Body Mass Index 33.0-33.9, adult",False
+V8535,"Body Mass Index 35.0-35.9, adult",False
+V8536,"Body Mass Index 36.0-36.9, adult",False
+V8537,"Body Mass Index 37.0-37.9, adult",False
+V8541,"Body Mass Index 40.0-44.9, adult",False
+V8542,"Body Mass Index 45.0-49.9, adult",False
+V860,Driver of special all-terrain or other off-road motor vehicle injured in traffic accident,False
+V8609XS,"Driver of other special all-terrain or other off-road motor vehicle injured in traffic accident, sequela",False
+V8739,Contact with and (suspected) exposure to other potentially hazardous substances,False
+V8741,Personal history of antineoplastic chemotherapy,False
+V8801,Acquired absence of both cervix and uterus,False
+W010XXA,"Fall on same level from slipping, tripping and stumbling without subsequent striking against object, initial encounter",False
+W108XXA,"Fall (on) (from) other stairs and steps, initial encounter",False
+W1830XA,"Fall on same level, unspecified, initial encounter",False
+W1830XD,"Fall on same level, unspecified, subsequent encounter",False
+W1839XA,"Other fall on same level, initial encounter",False
+W19XXXA,"Unspecified fall, initial encounter",False
+W208XXA,"Other cause of strike by thrown, projected or falling object, initial encounter",False
+X58XXXA,"Exposure to other specified factors, initial encounter",False
+Y040XXA,"Assault by unarmed brawl or fight, initial encounter",False
+Y713,"Surgical instruments, materials and cardiovascular devices (including sutures) associated with adverse incidents",False
+Y828,Other medical devices associated with adverse incidents,False
+Y831,"Surgical operation with implant of artificial internal device as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y832,"Surgical operation with anastomosis, bypass or graft as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y834,"Other reconstructive surgery as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y838,"Other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y842,"Radiological procedure and radiotherapy as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y848,"Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",False
+Y92009,Unspecified place in unspecified non-institutional (private) residence as the place of occurrence of the external cause,False
+Y92018,Other place in single-family (private) house as the place of occurrence of the external cause,False
+Y92121,Bathroom in nursing home as the place of occurrence of the external cause,False
+Y92129,Unspecified place in nursing home as the place of occurrence of the external cause,False
+Y92199,Unspecified place in other specified residential institution as the place of occurrence of the external cause,False
+Y92230,Patient room in hospital as the place of occurrence of the external cause,False
+Y92234,Operating room of hospital as the place of occurrence of the external cause,False
+Y92238,Other place in hospital as the place of occurrence of the external cause,False
+Y92239,Unspecified place in hospital as the place of occurrence of the external cause,False
+Y92488,Other paved roadways as the place of occurrence of the external cause,False
+Y92512,"Supermarket, store or market as the place of occurrence of the external cause",False
+Y9289,Other specified places as the place of occurrence of the external cause,False
+Y929,Unspecified place or not applicable,False
+Z006,Encounter for examination for normal comparison and control in clinical research program,False
+Z1611,Resistance to penicillins,False
+Z1621,Resistance to vancomycin,False
+Z1623,Resistance to quinolones and fluoroquinolones,False
+Z1639,Resistance to other specified antimicrobial drug,False
+Z20828,Contact with and (suspected) exposure to other viral communicable diseases,False
+Z21,Asymptomatic human immunodeficiency virus [HIV] infection status,False
+Z23,Encounter for immunization,False
+Z430,Encounter for attention to tracheostomy,False
+Z433,Encounter for attention to colostomy,False
+Z434,Encounter for attention to other artificial openings of digestive tract,False
+Z45018,Encounter for adjustment and management of other part of cardiac pacemaker,False
+Z4502,Encounter for adjustment and management of automatic implantable cardiac defibrillator,False
+Z4689,Encounter for fitting and adjustment of other specified devices,False
+Z5111,Encounter for antineoplastic chemotherapy,False
+Z515,Encounter for palliative care,False
+Z5309,Procedure and treatment not carried out because of other contraindication,False
+Z590,Homelessness,False
+Z66,Do not resuscitate,False
+Z681,"Body mass index (BMI) 19.9 or less, adult",False
+Z6820,"Body mass index (BMI) 20.0-20.9, adult",False
+Z6823,"Body mass index (BMI) 23.0-23.9, adult",False
+Z6824,"Body mass index (BMI) 24.0-24.9, adult",False
+Z6826,"Body mass index (BMI) 26.0-26.9, adult",False
+Z6829,"Body mass index (BMI) 29.0-29.9, adult",False
+Z6830,"Body mass index (BMI) 30.0-30.9, adult",False
+Z6832,"Body mass index (BMI) 32.0-32.9, adult",False
+Z6833,"Body mass index (BMI) 33.0-33.9, adult",False
+Z6834,"Body mass index (BMI) 34.0-34.9, adult",False
+Z6835,"Body mass index (BMI) 35.0-35.9, adult",False
+Z6836,"Body mass index (BMI) 36.0-36.9, adult",False
+Z6837,"Body mass index (BMI) 37.0-37.9, adult",False
+Z6838,"Body mass index (BMI) 38.0-38.9, adult",False
+Z6841,"Body mass index (BMI) 40.0-44.9, adult",False
+Z720,Tobacco use,False
+Z7682,Awaiting organ transplant status,False
+Z781,Physical restraint status,False
+Z7901,Long term (current) use of anticoagulants,False
+Z7902,Long term (current) use of antithrombotics/antiplatelets,False
+Z792,Long term (current) use of antibiotics,False
+Z794,Long term (current) use of insulin,False
+Z79810,Long term (current) use of selective estrogen receptor modulators (SERMs),False
+Z7982,Long term (current) use of aspirin,False
+Z7984,Long term (current) use of oral hypoglycemic drugs,False
+Z79891,Long term (current) use of opiate analgesic,False
+Z800,Family history of malignant neoplasm of digestive organs,False
+Z801,"Family history of malignant neoplasm of trachea, bronchus and lung",False
+Z8049,Family history of malignant neoplasm of other genital organs,False
+Z8249,Family history of ischemic heart disease and other diseases of the circulatory system,False
+Z85048,"Personal history of other malignant neoplasm of rectum, rectosigmoid junction, and anus",False
+Z853,Personal history of malignant neoplasm of breast,False
+Z8546,Personal history of malignant neoplasm of prostate,False
+Z8547,Personal history of malignant neoplasm of testis,False
+Z85528,Personal history of other malignant neoplasm of kidney,True
+Z8571,Personal history of Hodgkin lymphoma,False
+Z85810,Personal history of malignant neoplasm of tongue,False
+Z85828,Personal history of other malignant neoplasm of skin,False
+Z85850,Personal history of malignant neoplasm of thyroid,False
+Z8639,"Personal history of other endocrine, nutritional and metabolic disease",False
+Z86711,Personal history of pulmonary embolism,False
+Z86718,Personal history of other venous thrombosis and embolism,False
+Z8673,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",False
+Z8674,Personal history of sudden cardiac arrest,False
+Z8701,Personal history of pneumonia (recurrent),False
+Z8711,Personal history of peptic ulcer disease,True
+Z8719,Personal history of other diseases of the digestive system,False
+Z87442,Personal history of urinary calculi,False
+Z8781,Personal history of (healed) traumatic fracture,False
+Z87820,Personal history of traumatic brain injury,False
+Z87891,Personal history of nicotine dependence,False
+Z89421,Acquired absence of other right toe(s),False
+Z89431,Acquired absence of right foot,False
+Z9012,Acquired absence of left breast and nipple,False
+Z9049,Acquired absence of other specified parts of digestive tract,False
+Z905,Acquired absence of kidney,True
+Z91128,Patient's intentional underdosing of medication regimen for other reason,False
+Z9114,Patient's other noncompliance with medication regimen,False
+Z915,Personal history of self-harm,False
+Z9181,History of falling,False
+Z923,Personal history of irradiation,False
+Z9282,Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission to current facility,False
+Z930,Tracheostomy status,False
+Z931,Gastrostomy status,False
+Z933,Colostomy status,False
+Z9484,Stem cells transplant status,False
+Z950,Presence of cardiac pacemaker,False
+Z951,Presence of aortocoronary bypass graft,False
+Z952,Presence of prosthetic heart valve,False
+Z953,Presence of xenogenic heart valve,False
+Z955,Presence of coronary angioplasty implant and graft,False
+Z95810,Presence of automatic (implantable) cardiac defibrillator,False
+Z95820,Peripheral vascular angioplasty status with implants and grafts,False
+Z961,Presence of intraocular lens,False
+Z96651,Presence of right artificial knee joint,False
+Z980,Intestinal bypass and anastomosis status,False
+Z981,Arthrodesis status,False
+Z9884,Bariatric surgery status,False
+Z9911,Dependence on respirator [ventilator] status,False
+Z992,Dependence on renal dialysis,True
+Z9981,Dependence on supplemental oxygen,False

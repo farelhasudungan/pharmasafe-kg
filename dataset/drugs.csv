@@ -1,0 +1,773 @@
+drugId,name,stock,price,isCovered,isGeneric
+DRG0001,*NF* Ertapenem Sodium,0,324000,False,False
+DRG0002,Ertapenem 1000mg (Generik RS),96,113400,True,True
+DRG0003,0.9% NaCl (EXCEL/ViaFLO BAG),165,72000,True,True
+DRG0004,ALPRAZolam,16,252000,True,False
+DRG0005,AcetaZOLamide,123,191000,False,False
+DRG0006,Acetazolamide 250mg (Generik RS),127,66850,True,True
+DRG0007,AcetaZOLamide Sodium,54,50000,True,True
+DRG0008,Acetaminophen,101,220000,True,False
+DRG0009,Acetaminophen (Liquid),38,162000,False,False
+DRG0010,Acetaminophen 650mg (Generik RS),137,56700,True,True
+DRG0011,Acetaminophen IV,106,27000,True,True
+DRG0012,Acetaminophen w/Codeine,169,286000,True,False
+DRG0013,Acetaminophen-Caff-Butalbital,0,245000,False,False
+DRG0014,Acetaminophen-Caff-Butalbital 250mg (Generik RS),51,85750,True,True
+DRG0015,Acetylcysteine (IV),152,73000,True,True
+DRG0016,Acetylcysteine 20%,111,173000,True,False
+DRG0017,Acyclovir,156,150000,False,False
+DRG0018,Acyclovir 400mg (Generik RS),115,52500,True,True
+DRG0019,Albumin 25%,162,61000,True,True
+DRG0020,Albumin 25% (12.5g / 50mL),32,208000,True,False
+DRG0021,Albumin 5%,73,133000,False,False
+DRG0022,Albumin 25000mg (Generik RS),114,46550,True,True
+DRG0023,Albumin 5% (12.5g / 250mL),74,25000,True,True
+DRG0024,Albumin 5% (25g / 500mL),112,161000,True,False
+DRG0025,Albuterol 0.083% Neb Soln,0,252000,False,False
+DRG0026,Albuterol 8000mg (Generik RS),156,88200,True,True
+DRG0027,Albuterol Inhaler,56,61000,True,True
+DRG0028,Albuterol-Ipratropium,105,299000,True,False
+DRG0029,Allopurinol,83,217000,False,False
+DRG0030,Allopurinol 100mg (Generik RS),58,75950,True,True
+DRG0031,Alprazolam,151,36000,True,True
+DRG0032,Alteplase,56,235000,True,False
+DRG0033,Alteplase (Catheter Clearance),112,346000,False,False
+DRG0034,Alteplase 1mg (Generik RS),109,121099,True,True
+DRG0035,Aluminum Hydroxide Suspension,71,86000,True,True
+DRG0036,Aluminum-Magnesium Hydrox.-Simethicone,29,276000,True,False
+DRG0037,Amantadine,0,227000,False,False
+DRG0038,Amantadine 100mg (Generik RS),48,79450,True,True
+DRG0039,Ambisome,117,55000,True,True
+DRG0040,Amino Acids 4.25%-Dextrose 5%,31,247000,True,False
+DRG0041,Amino Acids 5%-Dextrose 15%,160,218000,False,False
+DRG0042,Amino 250mg (Generik RS),120,76300,True,True
+DRG0043,Aminocaproic Acid,142,42000,True,True
+DRG0044,Amiodarone,179,312000,True,False
+DRG0045,Amitriptyline,51,344000,False,False
+DRG0046,Amitriptyline 30mg (Generik RS),107,120399,True,True
+DRG0047,Amlodipine,78,32000,True,True
+DRG0048,Amoxicillin,152,397000,True,False
+DRG0049,Amoxicillin-Clavulanic Acid,0,244000,False,False
+DRG0050,Amoxicillin-Clavulanic 875mg (Generik RS),189,85400,True,True
+DRG0051,Ampicillin Sodium,164,69000,True,True
+DRG0052,Ampicillin-Sulbactam,107,314000,True,False
+DRG0053,AndroGel,50,222000,False,False
+DRG0054,Androgel 50mg (Generik RS),170,77700,True,True
+DRG0055,Apixaban,38,78000,True,True
+DRG0056,Aquaphor Ointment,43,134000,True,False
+DRG0057,Ascorbic Acid,175,188000,False,False
+DRG0058,Ascorbic 500mg (Generik RS),80,65800,True,True
+DRG0059,Aspirin,167,69000,True,True
+DRG0060,Aspirin (Buffered),113,142000,True,False
+DRG0061,Aspirin 81 mg,0,305000,False,False
+DRG0062,Aspirin 81mg (Generik RS),192,106750,True,True
+DRG0063,Aspirin EC,150,74000,True,True
+DRG0064,Atenolol,156,238000,True,False
+DRG0065,Atorvastatin,44,115000,False,False
+DRG0066,Atorvastatin 40mg (Generik RS),177,40250,True,True
+DRG0067,Atropine Sulfate,179,49000,True,True
+DRG0068,Atropine Sulfate 1%,43,284000,True,False
+DRG0069,Avapro,126,260000,False,False
+DRG0070,Avapro 300mg (Generik RS),80,91000,True,True
+DRG0071,Azithromycin,15,73000,True,True
+DRG0072,Aztreonam,143,244000,True,False
+DRG0073,Baclofen,0,201000,False,False
+DRG0074,Baclofen 10mg (Generik RS),169,70350,True,True
+DRG0075,Belladonna & Opium (16.2/30mg),175,28000,True,True
+DRG0076,Bengay Cream,178,262000,True,False
+DRG0077,Benzonatate,170,369000,False,False
+DRG0078,Benzonatate 100mg (Generik RS),90,129149,True,True
+DRG0079,Benztropine Mesylate,110,34000,True,True
+DRG0080,Bisacodyl,153,192000,True,False
+DRG0081,Blue CADD Cassette,15,381000,False,False
+DRG0082,Blue 250mg (Generik RS),193,133350,True,True
+DRG0083,Brimonidine Tartrate 0.15% Ophth.,140,56000,True,True
+DRG0084,BuPROPion,43,119000,True,False
+DRG0085,BuPROPion (Sustained Release),0,295000,False,False
+DRG0086,Bupropion 150mg (Generik RS),118,103250,True,True
+DRG0087,BuPROPion XL (Once Daily),29,45000,True,True
+DRG0088,Bumetanide,160,233000,True,False
+DRG0089,Bupivacaine 0.1%,36,150000,False,False
+DRG0090,Bupivacaine 250mg (Generik RS),164,52500,True,True
+DRG0091,BusPIRone,151,23000,True,True
+DRG0092,Busulfan,47,174000,True,False
+DRG0093,CARBOplatin,136,447000,False,False
+DRG0094,Carboplatin 10mg (Generik RS),180,156450,True,True
+DRG0095,Calcitonin Salmon,82,36000,True,True
+DRG0096,Calcitriol,170,380000,True,False
+DRG0097,Calcium Acetate,0,326000,False,False
+DRG0098,Calciumacetate 667mg (Generik RS),94,114100,True,True
+DRG0099,Calcium Carbonate,66,84000,True,True
+DRG0100,Calcium Chloride,117,269000,True,False
+DRG0101,Calcium Gluconate,110,442000,False,False
+DRG0102,Calciumgluconate 2000mg (Generik RS),152,154700,True,True
+DRG0103,Calcium Gluconate sliding scale (Critical Care-Ionized calcium),130,81000,True,True
+DRG0104,Caphosol,78,171000,True,False
+DRG0105,Capsaicin 0.025%,31,225000,False,False
+DRG0106,Capsaicin 60000mg (Generik RS),126,78750,True,True
+DRG0107,Captopril,165,17000,True,True
+DRG0108,Carbamazepine,73,393000,True,False
+DRG0109,Carbamide Peroxide 6.5%,0,411000,False,False
+DRG0110,Carbamide 250mg (Generik RS),96,143850,True,True
+DRG0111,Carvedilol,33,15000,True,True
+DRG0112,CeFAZolin,30,433000,True,False
+DRG0113,CefTAZidime,32,227000,False,False
+DRG0114,Ceftazidime 1000mg (Generik RS),48,79450,True,True
+DRG0115,CefTRIAXone,33,57000,True,True
+DRG0116,CefazoLIN,75,373000,True,False
+DRG0117,CefePIME,139,252000,False,False
+DRG0118,Cefepime 2000mg (Generik RS),94,88200,True,True
+DRG0119,Cefpodoxime Proxetil,48,84000,True,True
+DRG0120,CeftriaXONE,162,402000,True,False
+DRG0121,Cepacol (Menthol),0,352000,False,False
+DRG0122,Cepacol 250mg (Generik RS),102,123199,True,True
+DRG0123,Cepacol (Sore Throat Lozenge),119,75000,True,True
+DRG0124,Cepastat (Phenol) Lozenge,39,207000,True,False
+DRG0125,Cephalexin,125,159000,False,False
+DRG0126,Cephalexin 250mg (Generik RS),130,55650,True,True
+DRG0127,Cetirizine,120,69000,True,True
+DRG0128,Chloraseptic Throat Spray,28,349000,True,False
+DRG0129,Chlorhexidine Gluconate 0.12% Oral Rinse,180,444000,False,False
+DRG0130,Chlorhexidine 250mg (Generik RS),65,155400,True,True
+DRG0131,Chlorothiazide Sodium,118,22000,True,True
+DRG0132,Chlorpheniramine Maleate,42,283000,True,False
+DRG0133,Chlorthalidone,0,237000,False,False
+DRG0134,Chlorthalidone 25mg (Generik RS),89,82950,True,True
+DRG0135,Cinacalcet,152,39000,True,True
+DRG0136,Ciprofloxacin 0.3% Ophth Soln,50,339000,True,False
+DRG0137,Ciprofloxacin HCl,61,326000,False,False
+DRG0138,Ciprofloxacin 500mg (Generik RS),111,114100,True,True
+DRG0139,Ciprofloxacin IV,78,74000,True,True
+DRG0140,Cisatracurium Besylate,128,148000,True,False
+DRG0141,Citalopram,40,391000,False,False
+DRG0142,Citalopram 20mg (Generik RS),52,136850,True,True
+DRG0143,Clarithromycin,18,84000,True,True
+DRG0144,Clevidipine,75,157000,True,False
+DRG0145,Click Change <--- to Choose a Base Solution,0,195000,False,False
+DRG0146,Click 250mg (Generik RS),144,68250,True,True
+DRG0147,Clindamycin,138,77000,True,True
+DRG0148,CloNIDine,117,219000,True,False
+DRG0149,Clobetasol Propionate 0.05% Cream,57,140000,False,False
+DRG0150,Clobetasol 250mg (Generik RS),137,49000,True,True
+DRG0151,Clobetasol Propionate 0.05% Ointment,114,15000,True,True
+DRG0152,ClonazePAM,131,245000,True,False
+DRG0153,Clonazepam,123,256000,False,False
+DRG0154,Clonazepam 0mg (Generik RS),182,89600,True,True
+DRG0155,CloniDINE,54,77000,True,True
+DRG0156,Clonidine Patch 0.2 mg/24 hr,90,207000,True,False
+DRG0157,Clonidine Patch 0.3 mg/24 hr,0,221000,False,False
+DRG0158,Clonidine 0mg (Generik RS),54,77350,True,True
+DRG0159,Clopidogrel,153,89000,True,True
+DRG0160,Clotrimazole,95,141000,True,False
+DRG0161,Clotrimazole Cream,27,139000,False,False
+DRG0162,Clotrimazole 30000mg (Generik RS),189,48650,True,True
+DRG0163,Colchicine,143,76000,True,True
+DRG0164,Collagenase Ointment,55,381000,True,False
+DRG0165,Cosyntropin,145,139000,False,False
+DRG0166,Cosyntropin 0mg (Generik RS),60,48650,True,True
+DRG0167,Cyanocobalamin,32,38000,True,True
+DRG0168,Cyclobenzaprine,32,414000,True,False
+DRG0169,Cytarabine,0,230000,False,False
+DRG0170,Cytarabine 2000mg (Generik RS),143,80500,True,True
+DRG0171,D5LR,160,30000,True,True
+DRG0172,DAUNOrubicin,163,236000,True,False
+DRG0173,DOBUTamine,25,414000,False,False
+DRG0174,Dobutamine 250mg (Generik RS),198,144900,True,True
+DRG0175,DOPamine,122,25000,True,True
+DRG0176,DULoxetine,164,446000,True,False
+DRG0177,Dabigatran Etexilate,148,399000,False,False
+DRG0178,Dabigatran 150mg (Generik RS),120,139650,True,True
+DRG0179,Daptomycin,67,48000,True,True
+DRG0180,Darunavir,76,270000,True,False
+DRG0181,Decitabine,0,245000,False,False
+DRG0182,Decitabine 50mg (Generik RS),141,85750,True,True
+DRG0183,Desmopressin Acetate,180,31000,True,True
+DRG0184,Dexamethasone,132,263000,True,False
+DRG0185,Dexamethasone Ophthalmic Soln 0.1%,33,271000,False,False
+DRG0186,Dexamethasone 4mg (Generik RS),42,94850,True,True
+DRG0187,Dexamethasone Ophthalmic Susp 0.1%,174,73000,True,True
+DRG0188,Dexamethasone Sod Phosphate,40,398000,True,False
+DRG0189,Dexmedetomidine,152,147000,False,False
+DRG0190,Dexmedetomidine 0mg (Generik RS),94,51450,True,True
+DRG0191,Dextran 40 10% in NS,82,79000,True,True
+DRG0192,Dextromethorphan-Guaifenesin (Sugar Free),104,177000,True,False
+DRG0193,Diazepam,0,145000,False,False
+DRG0194,Diazepam 5mg (Generik RS),102,50750,True,True
+DRG0195,Diazepam - CIWA protocol,87,62000,True,True
+DRG0196,Digox,127,190000,True,False
+DRG0197,Digoxin,92,388000,False,False
+DRG0198,Digoxin 0mg (Generik RS),196,135800,True,True
+DRG0199,Diltiazem,17,82000,True,True
+DRG0200,Diltiazem Extended-Release,91,393000,True,False
+DRG0201,DiphenhydrAMINE,41,449000,False,False
+DRG0202,Diphenhydramine 37mg (Generik RS),74,157150,True,True
+DRG0203,Divalproex (DELayed Release),44,48000,True,True
+DRG0204,Divalproex (EXTended Release),156,164000,True,False
+DRG0205,Divalproex Sod. Sprinkles,0,189000,False,False
+DRG0206,Divalproex 125mg (Generik RS),109,66150,True,True
+DRG0207,Docusate,169,51000,True,True
+DRG0208,Docusate Sodium,102,217000,True,False
+DRG0209,Docusate Sodium (Liquid),177,214000,False,False
+DRG0210,Docusate 100mg (Generik RS),107,74900,True,True
+DRG0211,Dofetilide,140,79000,True,True
+DRG0212,Donepezil,28,238000,True,False
+DRG0213,Dorzolamide 2% Ophth. Soln.,177,157000,False,False
+DRG0214,Dorzolamide 250mg (Generik RS),148,54950,True,True
+DRG0215,Dorzolamide 2%/Timolol 0.5% Ophth.,26,50000,True,True
+DRG0216,Doxazosin,100,111000,True,False
+DRG0217,Doxercalciferol,0,176000,False,False
+DRG0218,Doxercalciferol 0mg (Generik RS),107,61599,True,True
+DRG0219,Doxycycline Hyclate,128,35000,True,True
+DRG0220,Dronabinol,124,392000,True,False
+DRG0221,Duloxetine,17,397000,False,False
+DRG0222,Duloxetine 30mg (Generik RS),68,138950,True,True
+DRG0223,EPINEPHrine,53,24000,True,True
+DRG0224,Emtricitabine-Tenofovir (Truvada),24,389000,True,False
+DRG0225,Enalapril Maleate,164,299000,False,False
+DRG0226,Enalapril 10mg (Generik RS),181,104650,True,True
+DRG0227,Enalaprilat,125,33000,True,True
+DRG0228,Enoxaparin Sodium,25,175000,True,False
+DRG0229,Epinephrine 1:1000,0,267000,False,False
+DRG0230,Epinephrine 0mg (Generik RS),133,93450,True,True
+DRG0231,Epoetin Alfa,106,20000,True,True
+DRG0232,Erythromycin,78,217000,True,False
+DRG0233,Erythromycin 0.5% Ophth Oint,105,162000,False,False
+DRG0234,Erythromycin 1000mg (Generik RS),183,56700,True,True
+DRG0235,Escitalopram Oxalate,173,67000,True,True
+DRG0236,Esmolol,75,189000,True,False
+DRG0237,Esomeprazole sodium,60,193000,False,False
+DRG0238,Esomeprazole 40mg (Generik RS),145,67550,True,True
+DRG0239,Estrogens Conjugated,60,18000,True,True
+DRG0240,Etoposide,120,280000,True,False
+DRG0241,Ezetimibe,0,237000,False,False
+DRG0242,Ezetimibe 10mg (Generik RS),108,82950,True,True
+DRG0243,FLUoxetine,42,35000,True,True
+DRG0244,Famotidine,24,305000,True,False
+DRG0245,Febuxostat,71,350000,False,False
+DRG0246,Febuxostat 40mg (Generik RS),91,122499,True,True
+DRG0247,Felodipine,104,73000,True,True
+DRG0248,Fenofibrate,73,266000,True,False
+DRG0249,Fentanyl Citrate,21,224000,False,False
+DRG0250,Fentanyl 2mg (Generik RS),89,78400,True,True
+DRG0251,Fentanyl PCA,99,66000,True,True
+DRG0252,Fentanyl Patch,32,252000,True,False
+DRG0253,Ferric Gluconate,0,252000,False,False
+DRG0254,Ferric 62mg (Generik RS),129,88200,True,True
+DRG0255,Ferrous Gluconate,117,80000,True,True
+DRG0256,Ferrous Sulfate,99,384000,True,False
+DRG0257,Ferrous Sulfate (Liquid),44,124000,False,False
+DRG0258,Ferrous 300mg (Generik RS),106,43400,True,True
+DRG0259,Fexofenadine,163,37000,True,True
+DRG0260,Filgrastim,24,245000,True,False
+DRG0261,Filgrastim-sndz,167,165000,False,False
+DRG0262,Filgrastim-Sndz 0mg (Generik RS),151,57749,True,True
+DRG0263,Finasteride,95,59000,True,True
+DRG0264,Fish Oil (Omega 3),170,333000,True,False
+DRG0265,Fleet Enema,0,371000,False,False
+DRG0266,Fleet 250mg (Generik RS),69,129849,True,True
+DRG0267,Fleet Enema (Mineral Oil),162,64000,True,True
+DRG0268,Fluconazole,80,207000,True,False
+DRG0269,Fludarabine Phosphate,126,132000,False,False
+DRG0270,Fludarabine 50mg (Generik RS),40,46200,True,True
+DRG0271,Fludrocortisone Acetate,152,81000,True,True
+DRG0272,Fluoxetine,108,210000,True,False
+DRG0273,Fluticasone Propionate 110mcg,32,330000,False,False
+DRG0274,Fluticasone 12000mg (Generik RS),124,115499,True,True
+DRG0275,Fluticasone Propionate NASAL,46,55000,True,True
+DRG0276,Fluticasone-Salmeterol Diskus (100/50),144,263000,True,False
+DRG0277,Fluticasone-Salmeterol Diskus (250/50),0,268000,False,False
+DRG0278,Fluticasone-Salmeterol 0mg (Generik RS),144,93800,True,True
+DRG0279,FoLIC Acid,118,56000,True,True
+DRG0280,Fosaprepitant,156,261000,True,False
+DRG0281,Fosphenytoin,64,175000,False,False
+DRG0282,Fosphenytoin 100mg (Generik RS),147,61249,True,True
+DRG0283,Furosemide,59,63000,True,True
+DRG0284,Furosemide-Heart Failure,160,425000,True,False
+DRG0285,Gabapentin,118,264000,False,False
+DRG0286,Gabapentin 300mg (Generik RS),180,92400,True,True
+DRG0287,Gastroview (Diatrizoate Meglumine & Sodium),92,15000,True,True
+DRG0288,Gemfibrozil,68,256000,True,False
+DRG0289,Gentamicin,0,330000,False,False
+DRG0290,Gentamicin 80mg (Generik RS),188,115499,True,True
+DRG0291,Gentamicin 0.3% Ophth. Soln,134,56000,True,True
+DRG0292,GlipiZIDE,128,336000,True,False
+DRG0293,GlipiZIDE XL,145,219000,False,False
+DRG0294,Glipizide 5mg (Generik RS),161,76650,True,True
+DRG0295,Glucagon,36,36000,True,True
+DRG0296,Glutamine,146,255000,True,False
+DRG0297,GlyBURIDE,177,449000,False,False
+DRG0298,Glyburide 5mg (Generik RS),198,157150,True,True
+DRG0299,Glycerin Supps,38,57000,True,True
+DRG0300,Glycopyrrolate,94,230000,True,False
+DRG0301,Glycopyrrolate (CVICU Reversal Protocol),0,225000,False,False
+DRG0302,Glycopyrrolate 0mg (Generik RS),90,78750,True,True
+DRG0303,Golytely,21,33000,True,True
+DRG0304,GuaiFENesin,77,133000,True,False
+DRG0305,Guaifenesin,171,353000,False,False
+DRG0306,Guaifenesin 200mg (Generik RS),58,123549,True,True
+DRG0307,Guaifenesin ER,121,73000,True,True
+DRG0308,Guaifenesin-CODEINE Phosphate,162,432000,True,False
+DRG0309,Guaifenesin-Dextromethorphan,113,209000,False,False
+DRG0310,Guaifenesin-Dextromethorphan 250mg (Generik RS),166,73150,True,True
+DRG0311,HYDROcodone-Acetaminophen (5mg-325mg),77,66000,True,True
+DRG0312,HYDROmorphone,16,185000,True,False
+DRG0313,HYDROmorphone (Dilaudid),0,164000,False,False
+DRG0314,Hydromorphone 2mg (Generik RS),148,57399,True,True
+DRG0315,HYDROmorphone-HP,60,43000,True,True
+DRG0316,Haloperidol,133,375000,True,False
+DRG0317,Hemorrhoidal Suppository,157,135000,False,False
+DRG0318,Hemorrhoidal 250mg (Generik RS),103,47250,True,True
+DRG0319,Heparin,131,30000,True,True
+DRG0320,Heparin (CRRT Machine Priming),133,178000,True,False
+DRG0321,Heparin (Hemodialysis),158,381000,False,False
+DRG0322,Heparin 250mg (Generik RS),192,133350,True,True
+DRG0323,Heparin (IABP),128,55000,True,True
+DRG0324,Heparin Dwell (1000 Units/mL),144,423000,True,False
+DRG0325,Heparin Flush (10 units/ml),0,328000,False,False
+DRG0326,Heparin 250mg (Generik RS),180,114799,True,True
+DRG0327,Heparin Flush (100 units/ml),55,72000,True,True
+DRG0328,Heparin Flush (1000 units/mL),130,353000,True,False
+DRG0329,Heparin Sodium,78,242000,False,False
+DRG0330,Heparin 250mg (Generik RS),110,84700,True,True
+DRG0331,Hepatitis B Vaccine,139,81000,True,True
+DRG0332,HumaLOG,76,430000,True,False
+DRG0333,HydrALAZINE,127,250000,False,False
+DRG0334,Hydralazine 20mg (Generik RS),59,87500,True,True
+DRG0335,HydrALAzine,75,51000,True,True
+DRG0336,HydrOXYzine,100,249000,True,False
+DRG0337,Hydrocerin,0,273000,False,False
+DRG0338,Hydrocerin 250mg (Generik RS),178,95550,True,True
+DRG0339,Hydrochlorothiazide,50,25000,True,True
+DRG0340,Hydrocodone-Acetaminophen,74,187000,True,False
+DRG0341,Hydrocodone-Acetaminophen (5mg-325mg),54,306000,False,False
+DRG0342,Hydrocodone-Acetaminophen 5mg (Generik RS),94,107100,True,True
+DRG0343,Hydrocodone-Acetaminophen (5mg-500mg),121,23000,True,True
+DRG0344,Hydrocortisone,99,318000,True,False
+DRG0345,Hydrocortisone (Rectal) 2.5% Cream,134,387000,False,False
+DRG0346,Hydrocortisone 30000mg (Generik RS),146,135450,True,True
+DRG0347,Hydrocortisone Cream 2.5%,67,22000,True,True
+DRG0348,Hydrocortisone Na Succ.,114,325000,True,False
+DRG0349,Hydroxychloroquine Sulfate,0,409000,False,False
+DRG0350,Hydroxychloroquine 200mg (Generik RS),45,143150,True,True
+DRG0351,Hydroxyurea,112,88000,True,True
+DRG0352,Hyoscyamine,16,354000,True,False
+DRG0353,IDArubicin,91,290000,False,False
+DRG0354,Idarubicin 1mg (Generik RS),139,101500,True,True
+DRG0355,Ibuprofen,152,68000,True,True
+DRG0356,Ibuprofen Suspension,169,389000,True,False
+DRG0357,Indomethacin,139,222000,False,False
+DRG0358,Indomethacin 25mg (Generik RS),96,77700,True,True
+DRG0359,Influenza Vaccine Quadrivalent,126,49000,True,True
+DRG0360,Influenza Virus Vaccine,22,358000,True,False
+DRG0361,Insulin,0,309000,False,False
+DRG0362,Insulin 250mg (Generik RS),126,108150,True,True
+DRG0363,Insulin (Regular) for Hyperkalemia,57,66000,True,True
+DRG0364,Insulin Glargine  (CVICU Protocol),47,349000,True,False
+DRG0365,Insulin Human Regular,151,428000,False,False
+DRG0366,Insulin 250mg (Generik RS),46,149800,True,True
+DRG0367,Insulin Pump (Self Administering Medication),166,65000,True,True
+DRG0368,Insulin Regular Human (U-500),21,398000,True,False
+DRG0369,Insulin Syringe U-500,179,152000,False,False
+DRG0370,Insulin 250mg (Generik RS),149,53200,True,True
+DRG0371,Iohexol 240,133,32000,True,True
+DRG0372,Ipratropium Bromide MDI,27,203000,True,False
+DRG0373,Ipratropium Bromide Neb,0,243000,False,False
+DRG0374,Ipratropium 12900mg (Generik RS),137,85050,True,True
+DRG0375,Ipratropium-Albuterol Inhalation Spray,69,56000,True,True
+DRG0376,Ipratropium-Albuterol Neb,98,342000,True,False
+DRG0377,Isosorbide Dinitrate,112,282000,False,False
+DRG0378,Isosorbide 10mg (Generik RS),111,98700,True,True
+DRG0379,Isosorbide Dinitrate ER,79,68000,True,True
+DRG0380,Isosorbide Mononitrate,135,151000,True,False
+DRG0381,Isosorbide Mononitrate (Extended Release),153,119000,False,False
+DRG0382,Isosorbide 30mg (Generik RS),53,41650,True,True
+DRG0383,Isotonic Sodium Chloride,72,59000,True,True
+DRG0384,Ivermectin,32,442000,True,False
+DRG0385,Januvia,0,443000,False,False
+DRG0386,Januvia 100mg (Generik RS),50,155050,True,True
+DRG0387,Ketamine (For Intubation),78,18000,True,True
+DRG0388,Ketorolac,20,212000,True,False
+DRG0389,LOPERamide,54,428000,False,False
+DRG0390,Loperamide 2mg (Generik RS),101,149800,True,True
+DRG0391,LORazepam,136,31000,True,True
+DRG0392,LaMOTrigine,159,168000,True,False
+DRG0393,Labetalol,134,221000,False,False
+DRG0394,Labetalol 100mg (Generik RS),105,77350,True,True
+DRG0395,Lactulose,57,62000,True,True
+DRG0396,Lactulose Enema,170,420000,True,False
+DRG0397,LamoTRIgine,0,168000,False,False
+DRG0398,Lamotrigine 100mg (Generik RS),81,58799,True,True
+DRG0399,Lansoprazole Oral Disintegrating Tab,42,54000,True,True
+DRG0400,Latanoprost 0.005% Ophth. Soln.,21,406000,True,False
+DRG0401,LeVETiracetam,162,269000,False,False
+DRG0402,Levetiracetam 500mg (Generik RS),136,94150,True,True
+DRG0403,LeVETiracetam Oral Solution,65,65000,True,True
+DRG0404,Lenalidomide (Revlimide)15mg,166,148000,True,False
+DRG0405,LevETIRAcetam,77,431000,False,False
+DRG0406,Levetiracetam 500mg (Generik RS),66,150850,True,True
+DRG0407,Levalbuterol Neb,168,53000,True,True
+DRG0408,Levofloxacin,159,171000,True,False
+DRG0409,Levothyroxine Sodium,0,131000,False,False
+DRG0410,Levothyroxine 0mg (Generik RS),128,45850,True,True
+DRG0411,Lidocaine,124,83000,True,True
+DRG0412,Lidocaine 0.5%,109,448000,True,False
+DRG0413,Lidocaine 1%,144,145000,False,False
+DRG0414,Lidocaine 100mg (Generik RS),127,50750,True,True
+DRG0415,Lidocaine 1% (For PICC/Midline Insertions),122,16000,True,True
+DRG0416,Lidocaine 2%,42,360000,True,False
+DRG0417,Lidocaine 5% Patch,107,331000,False,False
+DRG0418,Lidocaine 100mg (Generik RS),157,115849,True,True
+DRG0419,Lidocaine Jelly 2%,126,34000,True,True
+DRG0420,Lidocaine Jelly 2% (Glydo),148,200000,True,False
+DRG0421,Lidocaine Jelly 2% (Urojet),0,443000,False,False
+DRG0422,Lidocaine 100mg (Generik RS),109,155050,True,True
+DRG0423,Lidocaine Viscous 2%,138,83000,True,True
+DRG0424,Lidocaine-Prilocaine,126,348000,True,False
+DRG0425,Linezolid,83,413000,False,False
+DRG0426,Linezolid 600mg (Generik RS),122,144550,True,True
+DRG0427,Lisinopril,37,46000,True,True
+DRG0428,Loratadine,130,252000,True,False
+DRG0429,Lorazepam,133,234000,False,False
+DRG0430,Lorazepam 2mg (Generik RS),185,81900,True,True
+DRG0431,Losartan Potassium,101,63000,True,True
+DRG0432,Maalox/Diphenhydramine/Lidocaine,141,124000,True,False
+DRG0433,Maalox/Lidocaine,0,276000,False,False
+DRG0434,Maalox 250mg (Generik RS),86,96600,True,True
+DRG0435,Magnesium Citrate,69,77000,True,True
+DRG0436,Magnesium Oxide,81,291000,True,False
+DRG0437,Magnesium Sulfate,86,284000,False,False
+DRG0438,Magnesiumsulfate 2000mg (Generik RS),192,99400,True,True
+DRG0439,Mannitol 20%,157,50000,True,True
+DRG0440,Meclizine,147,115000,True,False
+DRG0441,Meperidine,36,207000,False,False
+DRG0442,Meperidine 50mg (Generik RS),101,72450,True,True
+DRG0443,Meropenem,140,67000,True,True
+DRG0444,MetFORMIN (Glucophage),76,394000,True,False
+DRG0445,MetFORMIN XR (Glucophage XR),0,353000,False,False
+DRG0446,Metformin 500mg (Generik RS),165,123549,True,True
+DRG0447,MetRONIDAZOLE (FLagyl),19,72000,True,True
+DRG0448,Metamucil Fiber Singles,90,157000,True,False
+DRG0449,Methadone,118,223000,False,False
+DRG0450,Methadone 5mg (Generik RS),102,78050,True,True
+DRG0451,Methimazole,163,54000,True,True
+DRG0452,Methocarbamol,136,298000,True,False
+DRG0453,Methotrexate,150,393000,False,False
+DRG0454,Methotrexate 25mg (Generik RS),128,137550,True,True
+DRG0455,MethylPHENIDATE (Ritalin),155,69000,True,True
+DRG0456,MethylPREDNISolone Sod Succ,105,279000,True,False
+DRG0457,MethylPREDNISolone Sodium Succ,0,342000,False,False
+DRG0458,Methylprednisolone 125mg (Generik RS),109,119699,True,True
+DRG0459,Methylnaltrexone,79,54000,True,True
+DRG0460,Methylprednisolone,45,228000,True,False
+DRG0461,Metoclopramide,95,208000,False,False
+DRG0462,Metoclopramide 5mg (Generik RS),70,72800,True,True
+DRG0463,Metolazone,62,83000,True,True
+DRG0464,Metoprolol Succinate XL,70,208000,True,False
+DRG0465,Metoprolol Tartrate,85,357000,False,False
+DRG0466,Metoprolol 12mg (Generik RS),190,124949,True,True
+DRG0467,MetroNIDAZOLE,167,82000,True,True
+DRG0468,Micafungin,40,254000,True,False
+DRG0469,Miconazole 2% Cream,0,209000,False,False
+DRG0470,Miconazole 30000mg (Generik RS),115,73150,True,True
+DRG0471,Miconazole Nitrate Vag Cream 2%,107,44000,True,True
+DRG0472,Miconazole Powder 2%,92,201000,True,False
+DRG0473,Midazolam,151,117000,False,False
+DRG0474,Midazolam 100mg (Generik RS),72,40950,True,True
+DRG0475,Midodrine,26,50000,True,True
+DRG0476,Milk of Magnesia,156,137000,True,False
+DRG0477,Milrinone,47,259000,False,False
+DRG0478,Milrinone 20mg (Generik RS),165,90650,True,True
+DRG0479,Mirtazapine,18,28000,True,True
+DRG0480,Mitoxantrone,87,403000,True,False
+DRG0481,Morphine SR (MS Contin),0,350000,False,False
+DRG0482,Morphine 30mg (Generik RS),162,122499,True,True
+DRG0483,Morphine Sulfate,102,71000,True,True
+DRG0484,Morphine Sulfate (Oral Soln.),28,204000,True,False
+DRG0485,Morphine Sulfate (Oral Solution) 2 mg/mL,137,239000,False,False
+DRG0486,Morphine 10mg (Generik RS),69,83650,True,True
+DRG0487,Morphine Sulfate IR,117,23000,True,True
+DRG0488,MoviPrep,33,361000,True,False
+DRG0489,Multivitamin IV,176,405000,False,False
+DRG0490,Multivitamin 250mg (Generik RS),53,141750,True,True
+DRG0491,Multivitamins,53,34000,True,True
+DRG0492,Multivitamins W/minerals,92,398000,True,False
+DRG0493,Mupirocin Cream 2%,0,153000,False,False
+DRG0494,Mupirocin 22500mg (Generik RS),103,53550,True,True
+DRG0495,Mupirocin Nasal Ointment 2%,157,30000,True,True
+DRG0496,Mupirocin Ointment 2%,170,323000,True,False
+DRG0497,NIFEdipine,173,415000,False,False
+DRG0498,Nifedipine 10mg (Generik RS),97,145250,True,True
+DRG0499,NIFEdipine CR,112,81000,True,True
+DRG0500,NORepinephrine,128,340000,True,False
+DRG0501,Nadolol,165,262000,False,False
+DRG0502,Nadolol 20mg (Generik RS),149,91700,True,True
+DRG0503,Naloxone,160,54000,True,True
+DRG0504,Naproxen,30,427000,True,False
+DRG0505,Neomycin Sulfate,0,422000,False,False
+DRG0506,Neomycin 500mg (Generik RS),65,147700,True,True
+DRG0507,Neomycin-Polymyxin-Bacitracin,175,41000,True,True
+DRG0508,Neostigmine,82,218000,True,False
+DRG0509,Neostigmine (CVICU Reversal Protocol),35,448000,False,False
+DRG0510,Neostigmine 10mg (Generik RS),80,156800,True,True
+DRG0511,Nephrocaps,59,45000,True,True
+DRG0512,Neutra-Phos,34,392000,True,False
+DRG0513,NexIUM,15,190000,False,False
+DRG0514,Nexium 20mg (Generik RS),144,66500,True,True
+DRG0515,NiCARdipine IV,167,72000,True,True
+DRG0516,NiMODipine,89,350000,True,False
+DRG0517,Niacin,0,126000,False,False
+DRG0518,Niacin 100mg (Generik RS),99,44100,True,True
+DRG0519,Niacin SR,87,51000,True,True
+DRG0520,Nicotine Patch,33,342000,True,False
+DRG0521,Nicotine Polacrilex,82,229000,False,False
+DRG0522,Nicotine 2mg (Generik RS),200,80150,True,True
+DRG0523,Nimodipine,65,90000,True,True
+DRG0524,Nitrofurantoin Monohyd (MacroBID),44,327000,True,False
+DRG0525,Nitroglycerin,72,388000,False,False
+DRG0526,Nitroglycerin 100mg (Generik RS),78,135800,True,True
+DRG0527,Nitroglycerin Ointment  2%,51,49000,True,True
+DRG0528,Nitroglycerin SL,30,146000,True,False
+DRG0529,Nitroprusside Sodium,0,194000,False,False
+DRG0530,Nitroprusside 25mg (Generik RS),118,67900,True,True
+DRG0531,Nystatin,88,87000,True,True
+DRG0532,Nystatin Cream,46,334000,True,False
+DRG0533,Nystatin Oral Suspension,92,349000,False,False
+DRG0534,Nystatin 30000mg (Generik RS),143,122149,True,True
+DRG0535,Nystatin-Triamcinolone Cream,143,49000,True,True
+DRG0536,OLANZapine,141,386000,True,False
+DRG0537,OLANZapine (Disintegrating Tablet),35,334000,False,False
+DRG0538,Olanzapine 5mg (Generik RS),193,116899,True,True
+DRG0539,OSELTAMivir,125,20000,True,True
+DRG0540,Octreotide Acetate,169,275000,True,False
+DRG0541,Olanzapine,0,238000,False,False
+DRG0542,Olanzapine 5mg (Generik RS),46,83300,True,True
+DRG0543,Omeprazole,73,26000,True,True
+DRG0544,Ondansetron,165,404000,True,False
+DRG0545,Ondansetron ODT,83,120000,False,False
+DRG0546,Ondansetron 4mg (Generik RS),187,42000,True,True
+DRG0547,Opium Tincture,59,20000,True,True
+DRG0548,Orthopedic Solution,147,350000,True,False
+DRG0549,Oseltamivir,128,443000,False,False
+DRG0550,Oseltamivir 75mg (Generik RS),111,155050,True,True
+DRG0551,OxyCODONE (Immediate Release),164,38000,True,True
+DRG0552,OxyCODONE SR (OxyconTIN),177,333000,True,False
+DRG0553,OxyCODONE--Acetaminophen (5mg-325mg),0,361000,False,False
+DRG0554,Oxycodone--Acetaminophen 5mg (Generik RS),63,126349,True,True
+DRG0555,OxycoDONE (Immediate Release),104,75000,True,True
+DRG0556,OxycoDONE Liquid,100,319000,True,False
+DRG0557,OxycoDONE-Acetaminophen Elixir,41,274000,False,False
+DRG0558,Oxycodone-Acetaminophen 5mg (Generik RS),81,95900,True,True
+DRG0559,Oxycodone SR (OxyconTIN),120,57000,True,True
+DRG0560,Oxycodone-Acetaminophen,88,363000,True,False
+DRG0561,Oxycodone-Acetaminophen (5mg-325mg),117,449000,False,False
+DRG0562,Oxycodone-Acetaminophen 5mg (Generik RS),180,157150,True,True
+DRG0563,Oxymetazoline,131,19000,True,True
+DRG0564,PARoxetine,95,155000,True,False
+DRG0565,PHENObarbital,0,239000,False,False
+DRG0566,Phenobarbital 130mg (Generik RS),122,83650,True,True
+DRG0567,PHENObarbital - ICU Alcohol Withdrawal (Initial Load / Rescue Dose),118,29000,True,True
+DRG0568,PHENObarbital - ICU Alcohol Withdrawal (Loading Dose 1),15,373000,True,False
+DRG0569,PHENObarbital - ICU Alcohol Withdrawal (Loading Dose 2 and 3),153,446000,False,False
+DRG0570,Phenobarbital 130mg (Generik RS),158,156100,True,True
+DRG0571,PHENObarbital Alcohol Withdrawal Dose Taper (Days 2-7),28,67000,True,True
+DRG0572,PHENYLEPHrine,147,206000,True,False
+DRG0573,PNEUMOcoccal 23-valent polysaccharide vaccine,174,295000,False,False
+DRG0574,Pneumococcal 0mg (Generik RS),167,103250,True,True
+DRG0575,Pamidronate,28,71000,True,True
+DRG0576,Pancrelipase 5000,83,214000,True,False
+DRG0577,Pantoprazole,0,391000,False,False
+DRG0578,Pantoprazole 40mg (Generik RS),73,136850,True,True
+DRG0579,Paroxetine,127,51000,True,True
+DRG0580,Perphenazine,46,358000,True,False
+DRG0581,Phenazopyridine,176,124000,False,False
+DRG0582,Phenazopyridine 100mg (Generik RS),195,43400,True,True
+DRG0583,Phenylephrine,55,45000,True,True
+DRG0584,Phenytoin,156,269000,True,False
+DRG0585,Phenytoin (Suspension),156,117000,False,False
+DRG0586,Phenytoin 100mg (Generik RS),144,40950,True,True
+DRG0587,Phenytoin Infatab,72,26000,True,True
+DRG0588,Phenytoin Sodium,133,168000,True,False
+DRG0589,Phenytoin Sodium (IV),0,170000,False,False
+DRG0590,Phenytoin 100mg (Generik RS),79,59499,True,True
+DRG0591,Phosphorus,89,78000,True,True
+DRG0592,Phytonadione,84,370000,True,False
+DRG0593,Piperacillin-Tazobactam,138,322000,False,False
+DRG0594,Piperacillin-Tazobactam 4500mg (Generik RS),160,112700,True,True
+DRG0595,PlasmaLyte,131,46000,True,True
+DRG0596,Pneumococcal Vac Polyvalent,52,392000,True,False
+DRG0597,Polyethylene Glycol,63,306000,False,False
+DRG0598,Polyethylene 17000mg (Generik RS),193,107100,True,True
+DRG0599,Potassium Chloride,49,80000,True,True
+DRG0600,Potassium Chloride (Powder),85,145000,True,False
+DRG0601,Potassium Phosphate,0,322000,False,False
+DRG0602,Potassiumphosphate 250mg (Generik RS),127,112700,True,True
+DRG0603,Prasugrel,83,79000,True,True
+DRG0604,Pravastatin,87,111000,True,False
+DRG0605,Prazosin,165,262000,False,False
+DRG0606,Prazosin 5mg (Generik RS),188,91700,True,True
+DRG0607,PredniSONE,53,77000,True,True
+DRG0608,PrednisoLONE Acetate 1% Ophth. Susp.,152,338000,True,False
+DRG0609,Pregabalin,103,357000,False,False
+DRG0610,Pregabalin 75mg (Generik RS),125,124949,True,True
+DRG0611,Prochlorperazine,154,85000,True,True
+DRG0612,Promethazine,131,303000,True,False
+DRG0613,Propofol,0,274000,False,False
+DRG0614,Propofol 1000mg (Generik RS),88,95900,True,True
+DRG0615,Propranolol,161,45000,True,True
+DRG0616,Propranolol LA,74,306000,True,False
+DRG0617,Protamine Sulfate,26,320000,False,False
+DRG0618,Protamine 50mg (Generik RS),121,112000,True,True
+DRG0619,Pseudoephedrine,112,75000,True,True
+DRG0620,Psyllium,53,307000,True,False
+DRG0621,Psyllium Powder,24,363000,False,False
+DRG0622,Psyllium 3400mg (Generik RS),72,127049,True,True
+DRG0623,Psyllium Wafer,166,79000,True,True
+DRG0624,Pyridoxine,40,279000,True,False
+DRG0625,QUEtiapine Fumarate,0,335000,False,False
+DRG0626,Quetiapine 25mg (Generik RS),65,117249,True,True
+DRG0627,Quetiapine Fumarate,131,82000,True,True
+DRG0628,RISperidone,51,117000,True,False
+DRG0629,Racepinephrine,54,319000,False,False
+DRG0630,Racepinephrine 250mg (Generik RS),59,111650,True,True
+DRG0631,Raltegravir,82,75000,True,True
+DRG0632,Ramelteon,174,283000,True,False
+DRG0633,Ramipril,35,313000,False,False
+DRG0634,Ramipril 5mg (Generik RS),124,109550,True,True
+DRG0635,Ranitidine,112,83000,True,True
+DRG0636,Ranitidine (Liquid),175,272000,True,False
+DRG0637,Rasburicase,0,359000,False,False
+DRG0638,Rasburicase 1mg (Generik RS),178,125649,True,True
+DRG0639,RiTONAvir,173,19000,True,True
+DRG0640,Rifaximin,75,145000,True,False
+DRG0641,RisperiDONE,88,433000,False,False
+DRG0642,Risperidone 1mg (Generik RS),98,151550,True,True
+DRG0643,Rivaroxaban,126,26000,True,True
+DRG0644,Rocuronium,177,160000,True,False
+DRG0645,Ropivacaine 0.2%,128,161000,False,False
+DRG0646,Ropivacaine 250mg (Generik RS),82,56350,True,True
+DRG0647,Rosuvastatin Calcium,22,53000,True,True
+DRG0648,Sacubitril-Valsartan (24mg-26mg),98,133000,True,False
+DRG0649,Salmeterol Xinafoate Diskus (50 mcg),0,138000,False,False
+DRG0650,Salmeterol 28000mg (Generik RS),115,48300,True,True
+DRG0651,Sarna Lotion,110,60000,True,True
+DRG0652,Scopolamine Patch,52,330000,True,False
+DRG0653,Senna,150,235000,False,False
+DRG0654,Senna 8mg (Generik RS),145,82250,True,True
+DRG0655,Sertraline,61,87000,True,True
+DRG0656,Simethicone,59,197000,True,False
+DRG0657,Simvastatin,171,150000,False,False
+DRG0658,Simvastatin 10mg (Generik RS),137,52500,True,True
+DRG0659,Sodium Bicarbonate,142,45000,True,True
+DRG0660,Sodium CITRATE 4%,51,408000,True,False
+DRG0661,Sodium Chloride 3% (Hypertonic),0,228000,False,False
+DRG0662,Sodiumchloridehypertonic 250mg (Generik RS),158,79800,True,True
+DRG0663,Sodium Chloride 3% Inhalation Soln,132,47000,True,True
+DRG0664,Sodium Chloride Nasal,17,240000,True,False
+DRG0665,Sodium Fluoride 1.1% (Dental Gel),88,348000,False,False
+DRG0666,Fluoride 60000mg (Generik RS),179,121799,True,True
+DRG0667,Sodium Glycerophosphate,33,35000,True,True
+DRG0668,Sodium Phosphate,103,336000,True,False
+DRG0669,Sodium Polystyrene Sulfonate,91,410000,False,False
+DRG0670,Polystyrene 15000mg (Generik RS),148,143500,True,True
+DRG0671,Sotalol,131,47000,True,True
+DRG0672,Spironolactone,65,264000,True,False
+DRG0673,Succinylcholine,0,306000,False,False
+DRG0674,Succinylcholine 200mg (Generik RS),163,107100,True,True
+DRG0675,Sucralfate,75,28000,True,True
+DRG0676,SulfaSALAzine_,161,305000,True,False
+DRG0677,Sulfameth/Trimethoprim DS,162,293000,False,False
+DRG0678,Sulfameth 250mg (Generik RS),115,102550,True,True
+DRG0679,Sulfameth/Trimethoprim SS,20,52000,True,True
+DRG0680,Sulfamethoxazole-Trimethoprim,116,447000,True,False
+DRG0681,Syringe (Chemo),17,250000,False,False
+DRG0682,Syringechemo 250mg (Generik RS),184,87500,True,True
+DRG0683,Syringe (Iso-Osmotic Dextrose),170,21000,True,True
+DRG0684,Syringe (SW),88,364000,True,False
+DRG0685,Tacrolimus,0,227000,False,False
+DRG0686,Tacrolimus 0mg (Generik RS),195,79450,True,True
+DRG0687,Tacrolimus Suspension,71,60000,True,True
+DRG0688,Tamoxifen Citrate,63,435000,True,False
+DRG0689,Tamsulosin,79,427000,False,False
+DRG0690,Tamsulosin 0mg (Generik RS),75,149450,True,True
+DRG0691,Terbinafine 1% Cream,175,27000,True,True
+DRG0692,Thiamine,25,440000,True,False
+DRG0693,Thrombin,127,268000,False,False
+DRG0694,Thrombin 250mg (Generik RS),48,93800,True,True
+DRG0695,Thyroid,108,89000,True,True
+DRG0696,TiCAGRELOR,38,177000,True,False
+DRG0697,Tigecycline,0,261000,False,False
+DRG0698,Tigecycline 50mg (Generik RS),123,91350,True,True
+DRG0699,Timolol Maleate 0.5%,59,68000,True,True
+DRG0700,Tiotropium Bromide,48,212000,True,False
+DRG0701,Tizanidine,108,386000,False,False
+DRG0702,Tizanidine 2mg (Generik RS),175,135100,True,True
+DRG0703,Tobramycin Sulfate,84,79000,True,True
+DRG0704,Topiramate (Topamax),80,194000,True,False
+DRG0705,Torsemide,90,356000,False,False
+DRG0706,Torsemide 20mg (Generik RS),126,124599,True,True
+DRG0707,TraMADOL (Ultram),134,29000,True,True
+DRG0708,TraMADol,51,148000,True,False
+DRG0709,TraZODone,0,225000,False,False
+DRG0710,Trazodone 50mg (Generik RS),141,78750,True,True
+DRG0711,Triamcinolone Acetonide 0.025% Cream,108,86000,True,True
+DRG0712,Triamcinolone Acetonide 0.1% Cream,116,156000,True,False
+DRG0713,Triamcinolone Acetonide 0.1% Ointment,82,117000,False,False
+DRG0714,Triamcinolone 80000mg (Generik RS),177,40950,True,True
+DRG0715,Tricor,131,30000,True,True
+DRG0716,Trimethoprim,82,298000,True,False
+DRG0717,Tuberculin Protein,112,409000,False,False
+DRG0718,Tuberculin 250mg (Generik RS),135,143150,True,True
+DRG0719,Tucks Hemorrhoidal Oint 1%,74,28000,True,True
+DRG0720,Ursodiol,21,351000,True,False
+DRG0721,Valproic Acid,0,427000,False,False
+DRG0722,Valproic 250mg (Generik RS),183,149450,True,True
+DRG0723,Valsartan,171,56000,True,True
+DRG0724,Vancomycin,180,223000,True,False
+DRG0725,Vancomycin Enema,177,142000,False,False
+DRG0726,Vancomycin 500mg (Generik RS),158,49700,True,True
+DRG0727,Vancomycin Oral Liquid,119,53000,True,True
+DRG0728,Vasopressin,50,169000,True,False
+DRG0729,Vecuronium Bromide,24,133000,False,False
+DRG0730,Vecuronium 10mg (Generik RS),117,46550,True,True
+DRG0731,Venetoclax,44,78000,True,True
+DRG0732,Verapamil,75,159000,True,False
+DRG0733,Verapamil SR,0,385000,False,False
+DRG0734,Verapamil 240mg (Generik RS),74,134750,True,True
+DRG0735,Vitamin A,131,64000,True,True
+DRG0736,Vitamin B Complex,153,299000,True,False
+DRG0737,Vitamin B Complex w/C,165,324000,False,False
+DRG0738,Vitamin 250mg (Generik RS),79,113400,True,True
+DRG0739,Vitamin D,40,68000,True,True
+DRG0740,Vitamin D3,172,360000,True,False
+DRG0741,Vitamin E,86,318000,False,False
+DRG0742,Vitamin 250mg (Generik RS),48,111300,True,True
+DRG0743,Voriconazole,70,62000,True,True
+DRG0744,Warfarin,128,337000,True,False
+DRG0745,Xopenex Neb,0,230000,False,False
+DRG0746,Xopenex 0mg (Generik RS),132,80500,True,True
+DRG0747,Yellow CADD Cassette,109,27000,True,True
+DRG0748,ZIPRASidone Hydrochloride,180,388000,True,False
+DRG0749,Zinc Sulfate,30,293000,False,False
+DRG0750,Zinc 220mg (Generik RS),141,102550,True,True
+DRG0751,Ziprasidone Mesylate,63,50000,True,True
+DRG0752,Zolpidem Tartrate,131,172000,True,False
+DRG0753,adde,69,156000,False,False
+DRG0754,Adde 5mg (Generik RS),192,54600,True,True
+DRG0755,amLODIPine,27,17000,True,True
+DRG0756,brimonidine,77,280000,True,False
+DRG0757,ibrutinib,0,174000,False,False
+DRG0758,Ibrutinib 140mg (Generik RS),184,60899,True,True
+DRG0759,irbesartan,32,41000,True,True
+DRG0760,moxifloxacin,68,393000,True,False
+DRG0761,nitroglycerin,70,410000,False,False
+DRG0762,Nitroglycerin 60000mg (Generik RS),99,143500,True,True
+DRG0763,quiniDINE Gluconate E.R.,52,57000,True,True
+DRG0764,rifAXIMin,15,415000,True,False
+DRG0765,riluzole,52,251000,False,False
+DRG0766,Riluzole 50mg (Generik RS),73,87850,True,True
+DRG0767,ruxolitinib,79,84000,True,True
+DRG0768,sevelamer CARBONATE,43,199000,True,False
+DRG0769,traZODONE,0,448000,False,False
+DRG0770,Trazodone 50mg (Generik RS),46,156800,True,True
+DRG0771,vancomycin,18,31000,True,True
+DRG0772,venetoclax,75,293000,True,False
