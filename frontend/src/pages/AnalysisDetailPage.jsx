@@ -91,7 +91,6 @@ function AnalysisDetail({ id }) {
                   {q.loading ? 'Menjalankan…' : 'Jalankan'}
                 </button>
               </div>
-              {meta.writes && <p className="footnote">Query ini menulis ke database, jadi tidak dijalankan otomatis.</p>}
             </form>
           </Section>
 

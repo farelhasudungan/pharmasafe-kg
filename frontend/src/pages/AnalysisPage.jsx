@@ -21,7 +21,6 @@ export default function AnalysisPage() {
                 <span className="query-id">{id.toUpperCase()}</span>
                 <span className="muted small">{q.owner}</span>
                 {pending && <span className="tag">Belum tersedia</span>}
-                {q.writes && <span className="tag tag-warn">Menulis ke DB</span>}
               </span>
               <strong>{q.title}</strong>
               <span className="muted small">{q.question}</span>

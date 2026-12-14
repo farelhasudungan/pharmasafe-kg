@@ -86,7 +86,7 @@ export const QUERIES = {
     path: '/queries/q4b-gds',
     file: 'q4b_gds_centrality.cypher',
     question: 'Versi GDS dari Q4a: weighted degree dan betweenness centrality (zat penghubung).',
-    why: 'Memakai library Graph Data Science. Kueri ini MENULIS property riskWeight ke database, jadi hanya dijalankan manual.',
+    why: 'Memakai library Graph Data Science untuk menghitung weighted degree dan betweenness centrality pada jaringan bentrok zat aktif.',
     usedIn: 'Formularium (Zat yang diawasi)',
     relProps: ['CLASHES_WITH.level (riskWeight)'],
     params: [{ key: 'limit', label: 'Jumlah baris', type: 'number', default: 15, min: 1, max: 100 }],

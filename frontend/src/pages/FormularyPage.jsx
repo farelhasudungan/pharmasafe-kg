@@ -184,7 +184,7 @@ function NetworkTab() {
 
       <Section
         title="Analisis Neo4j GDS"
-        desc="Weighted degree dan betweenness centrality dari Graph Data Science. Query ini menulis property riskWeight, jadi hanya jalan kalau tombolnya diklik."
+        desc="Weighted degree dan betweenness centrality dari Graph Data Science."
         tech={gds.raw ? [gds] : []}
         actions={
           <button type="button" className="btn btn-primary" onClick={gds.run} disabled={gds.loading}>

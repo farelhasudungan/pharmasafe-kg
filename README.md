@@ -3,7 +3,7 @@
 **Sistem Pendukung Keputusan Peresepan Klinis, Deteksi Interaksi Obat Bentrok, dan Rekomendasi Substitusi Obat Formularium Berbasis Graph Database (Neo4j)**
 
 Final Project Mata Kuliah **Rekayasa Sistem Berbasis Pengetahuan (RSBP) 2026**  
-Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (ITS)
+Departemen Teknik Informatika, FTEIC - Institut Teknologi Sepuluh Nopember (ITS)
 
 ---
 
@@ -59,7 +59,6 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (IT
 │       ├── components/             # Layout, kartu, tabel, graf (Cytoscape), panel Detail teknis
 │       ├── hooks/store.js          # Keputusan apoteker disimpan di browser
 │       └── pages/                  # Beranda, Verifikasi, Review pasien, Cek interaksi, Stok, Formularium, Analisis
-└── docs/                           # Dokumen tugas, slide Pra-FP, catatan revisi, panduan demo
 ```
 
 ---
@@ -68,14 +67,14 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (IT
 
 * **10 Label Node** (dengan hierarki bertingkat `>= 2` level): `:Patient` (`:Elderly` / `:Adult`), `:Visit` (`:Emergency` / `:Inpatient`), `:RoomUnit`, `:Doctor`, `:Prescription`, `:Drug` (`:Covered` / `:Uncovered` & `:Generic` / `:Branded`), `:Supplier`, `:DrugCategory` (pohon 3 level via `:SUBCATEGORY_OF`), `:Ingredient`, dan `:Disease` (`:Chronic` / `:Acute`).
 * **13 Jenis Relasi Semantik** lengkap dengan *relationship properties* yang dipakai langsung di penalaran bisnis:
-  * `[:CLASHES_WITH {level, riskWeight}]` — bobot penalti risiko bentrok (`Major=3`, `Moderate=2`, `Minor=1`).
-  * `[:SUPPLIED_BY {leadTimeDays, supplyPrice}]` — *tie-breaker* kecepatan & harga pemasok.
-  * `[:MADE_OF {strengthMg}]` — perbandingan takaran dosis obat.
-  * `[:DIAGNOSED_WITH {isPrimary}]` — pembeda penyakit utama vs penyakit penyerta.
-  * `[:CONTAINS_DRUG {startTime, stopTime, durationDays}]` — durasi konsumsi obat.
+  * `[:CLASHES_WITH {level, riskWeight}]` - bobot penalti risiko bentrok (`Major=3`, `Moderate=2`, `Minor=1`).
+  * `[:SUPPLIED_BY {leadTimeDays, supplyPrice}]` - *tie-breaker* kecepatan & harga pemasok.
+  * `[:MADE_OF {strengthMg}]` - perbandingan takaran dosis obat.
+  * `[:DIAGNOSED_WITH {isPrimary}]` - pembeda penyakit utama vs penyakit penyerta.
+  * `[:CONTAINS_DRUG {startTime, stopTime, durationDays}]` - durasi konsumsi obat.
 * **Algoritma Penalaran Graf:**
-  1. **Weighted Shortest Path (`Q3a`, `Q3b`)** — mencari obat pengganti terdekat di hierarki `:DrugCategory` (`*1..2`) dengan bobot penalti `c.level`, bebas `:UNSAFE_FOR`, serta *tie-breaker* `leadTimeDays` & `supplyPrice`.
-  2. **Weighted Degree & Betweenness Centrality (`Q4a`, `Q4b-GDS`)** — mengidentifikasi zat aktif pemicu konflik tertinggi menggunakan Cypher maupun plugin resmi **Neo4j Graph Data Science (GDS)**.
+  1. **Weighted Shortest Path (`Q3a`, `Q3b`)** - mencari obat pengganti terdekat di hierarki `:DrugCategory` (`*1..2`) dengan bobot penalti `c.level`, bebas `:UNSAFE_FOR`, serta *tie-breaker* `leadTimeDays` & `supplyPrice`.
+  2. **Weighted Degree & Betweenness Centrality (`Q4a`, `Q4b-GDS`)** - mengidentifikasi zat aktif pemicu konflik tertinggi menggunakan Cypher maupun plugin resmi **Neo4j Graph Data Science (GDS)**.
 
 ---
 
@@ -161,6 +160,14 @@ Buka browser dan akses dokumentasi interaktif Swagger UI di:
 | `GET` | `/api/queries/cek-kombinasi` | **Pendukung:** Bentrok antar obat terpilih + pantangan terhadap penyakit (`drug`, `icd` boleh berulang) |
 | `GET` | `/api/queries/kunjungan/{visit_id}/masalah` | **Pendukung:** Pasangan bentrok Major/Moderate per kunjungan + diagnosis pasien |
 | `GET` | `/api/queries/q8` | **Q8 (Faisal):** Antisipasi obat kritis pemasok tunggal: stok menipis, dipakai banyak kunjungan, satu `SUPPLIED_BY` dengan `leadTimeDays` lama, plus alternatif berkandungan sama (`MADE_OF.strengthMg`) dari pemasok lain (`max_stock`, `min_visits`, `min_lead_time`, `max_alt`, `limit`) |
+
+---
+
+## Deklarasi Pengunaan AI
+
+Kelompok menggunakan asisten AI Claude (Anthropic) melalui Claude Code selama pengerjaan proyek. Penggunaannya meliputi: peninjauan kesesuaian slide dan kueri dengan instruksi final project, penyusunan draf dan pengujian kueri Cypher, penelusuran galat saat menjalankan backend dan frontend, perapian antarmuka web, serta penyusunan draf laporan ini. <br>
+Seluruh keluaran AI diperiksa, dijalankan, dan diuji kembali oleh anggota kelompok pada Neo4j dengan data proyek. Keputusan rancangan graf, pemilihan sumber data, dan isi akhir laporan menjadi tanggung jawab kelompok.
+
 
 ---
 
