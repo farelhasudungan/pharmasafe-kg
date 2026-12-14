@@ -35,7 +35,7 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (IT
 │       └── routers/
 │           ├── health.py           # /api/health, /api/stats
 │           ├── explorer.py         # /api/visits, /api/visits/{id}/drugs, /api/graph/visit/{id}
-│           └── queries.py          # /api/queries/q1 .. q4b-gds (siap tambah q5..q8)
+│           └── queries.py          # /api/queries/q1 .. q4b-gds, q7, q8 (slot q5, q6)
 ├── cypher/                         # Kumpulan skrip Cypher untuk Neo4j Desktop
 │   ├── 00_import_neo4j.cypher      # Constraint & LOAD CSV seluruh 18 file dataset
 │   ├── q1_polypharmacy_risk.cypher
@@ -44,8 +44,21 @@ Departemen Teknik Informatika, FTEIC — Institut Teknologi Sepuluh Nopember (IT
 │   ├── q3a_weighted_shortest_path.cypher
 │   ├── q3b_hospital_substitution_audit.cypher
 │   ├── q4a_weighted_degree_cypher.cypher
-│   └── q4b_gds_centrality.cypher
+│   ├── q4b_gds_centrality.cypher
+│   ├── q7_disease_pair_safe_recommendation.cypher  # dibaca langsung oleh endpoint /api/queries/q7
+│   ├── q8_single_supplier_critical_stock.cypher    # dibaca langsung oleh endpoint /api/queries/q8
+│   └── pendukung_rekomendasi_obat_per_penyakit.cypher # query pendukung Cek interaksi
 ├── dataset/                        # 18 file CSV bersih hasil harmonisasi data riil
+├── frontend/                       # Web app React 18 + Vite (memanggil API FastAPI di atas)
+│   ├── package.json
+│   ├── vite.config.js              # Proxy /api -> http://127.0.0.1:8000
+│   └── src/
+│       ├── api/client.js           # Pemanggil API (GET + query string)
+│       ├── hooks/api.js            # useEndpoint(): status loading / error / data per endpoint
+│       ├── queries.js              # Daftar Q1–Q8: endpoint, file Cypher, penjelasan
+│       ├── components/             # Layout, kartu, tabel, graf (Cytoscape), panel Detail teknis
+│       ├── hooks/store.js          # Keputusan apoteker disimpan di browser
+│       └── pages/                  # Beranda, Verifikasi, Review pasien, Cek interaksi, Stok, Formularium, Analisis
 └── docs/                           # Dokumen tugas, slide Pra-FP, catatan revisi, panduan demo
 ```
 
@@ -90,7 +103,34 @@ pip install -r backend/requirements.txt
 uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
 ```
 
-### 4. Uji API via Swagger UI
+### 4. Jalankan Frontend
+Di terminal kedua (backend tetap jalan):
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Buka http://localhost:5173. Semua pemanggilan `/api/...` diteruskan ke FastAPI di port 8000.
+
+Aplikasi dibuat untuk satu peran: **apoteker rumah sakit**. Alurnya: Beranda → Verifikasi resep → Review pasien (putuskan tiap masalah) → Cek interaksi / Stok / Formularium. Halaman **Analisis query** menampilkan Q1–Q8 satu per satu untuk penjelasan ke dosen.
+
+| Halaman | Dipakai untuk | Endpoint |
+| :--- | :--- | :--- |
+| Beranda | Tugas hari ini: resep yang belum diverifikasi, obat yang perlu dipesan | Q1, Q8 |
+| Verifikasi resep | Antrean pasien urut skor risiko, filter ruang & status | Q1, Q2a, `/api/visits` |
+| Review pasien (`/verifikasi/:id`) | Daftar masalah (bentrok Major, stok habis, pantangan), cari pengganti, putuskan Ganti/Tetap, tandai selesai | `/api/queries/kunjungan/{id}/masalah`, `/api/visits/{id}/drugs`, Q3a, Q5, `/api/graph/visit/{id}` |
+| Cek interaksi | Pilih penyakit pasien → obat yang aman & yang dihindari per penyakit; cek kombinasi obat yang dipilih | `/api/queries/penyakit`, `/api/queries/rekomendasi`, `/api/queries/cek-kombinasi` |
+| Stok & pengadaan | Obat kritis pemasok tunggal + alternatif, tandai sudah dipesan; penghematan generik | Q8, Q6 |
+| Formularium | Paket terapi per kombinasi penyakit, zat yang diawasi (Cypher & GDS), audit penggantian | Q7, Q4a, Q4b-GDS, Q3b |
+| Analisis query | Satu halaman per query: pertanyaan, properti relasi, parameter, hasil, Cypher | Q1–Q8 |
+
+Keputusan apoteker (Ganti/Tetap, selesai, sudah dipesan) disimpan di **browser** (localStorage), tidak ditulis ke Neo4j.
+
+Tombol `<>` di pojok setiap kartu membuka panel **Detail teknis** (endpoint, parameter yang bisa diubah, hasil mentah, dan isi file Cypher), untuk menjelaskan kueri saat demo.
+Bagian yang endpoint-nya belum ada (respons 404) otomatis tampil sebagai "Data belum tersedia".
+Q4b-GDS **menulis** property `riskWeight` ke database, jadi di frontend hanya dijalankan lewat tombol "Jalankan GDS".
+
+### 5. Uji API via Swagger UI
 Buka browser dan akses dokumentasi interaktif Swagger UI di:
 * **Swagger Docs:** http://127.0.0.1:8000/docs
 * **Health Check:** http://127.0.0.1:8000/api/health
@@ -113,6 +153,14 @@ Buka browser dan akses dokumentasi interaktif Swagger UI di:
 | `GET` | `/api/queries/q3b` | **Q3b (Farrel):** Audit otomatis substitusi obat bermasalah skala rumah sakit |
 | `GET` | `/api/queries/q4a` | **Q4a (Farrel):** *Weighted Degree Centrality* (Pure Cypher, `order_by`) |
 | `GET` | `/api/queries/q4b-gds` | **Q4b (Farrel):** Native Neo4j GDS `gds.degree.stream` (weighted) & `gds.betweenness.stream` |
+| `GET` | `/api/queries/q5` | **Q5 (Mathias):** *belum dibuat*, kontrak kolom ada di komentar `queries.py` |
+| `GET` | `/api/queries/q6` | **Q6 (Mathias):** *belum dibuat*, kontrak kolom ada di komentar `queries.py` |
+| `GET` | `/api/queries/q7` | **Q7 (Faisal):** Rekomendasi obat aman untuk pasangan penyakit utama + penyerta: zat yang `TREATS` penyakit utama, bukan `UNSAFE_FOR` penyerta, tanpa bentrok Major dengan terapi penyerta; diurutkan dengan bobot `CLASHES_WITH.level`, `SUPPLIED_BY.leadTimeDays`, status tanggungan, dan bukti pemakaian (`icd_code`, `min_support`, `per_pair`, `limit`) |
+| `GET` | `/api/queries/penyakit` | **Pendukung:** Daftar penyakit yang punya relasi `TREATS` (untuk Cek interaksi) |
+| `GET` | `/api/queries/rekomendasi` | **Pendukung:** Rekomendasi & zat yang dihindari per penyakit untuk kombinasi penyakit (`icd` boleh berulang, `per_disease`) |
+| `GET` | `/api/queries/cek-kombinasi` | **Pendukung:** Bentrok antar obat terpilih + pantangan terhadap penyakit (`drug`, `icd` boleh berulang) |
+| `GET` | `/api/queries/kunjungan/{visit_id}/masalah` | **Pendukung:** Pasangan bentrok Major/Moderate per kunjungan + diagnosis pasien |
+| `GET` | `/api/queries/q8` | **Q8 (Faisal):** Antisipasi obat kritis pemasok tunggal: stok menipis, dipakai banyak kunjungan, satu `SUPPLIED_BY` dengan `leadTimeDays` lama, plus alternatif berkandungan sama (`MADE_OF.strengthMg`) dari pemasok lain (`max_stock`, `min_visits`, `min_lead_time`, `max_alt`, `limit`) |
 
 ---
 
