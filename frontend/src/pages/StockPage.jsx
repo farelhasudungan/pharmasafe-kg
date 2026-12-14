@@ -160,7 +160,8 @@ function CriticalStock() {
 }
 
 function Savings() {
-  const q6 = useEndpoint('q6', '/queries/q6', { limit: 50 })
+  const q6 = useEndpoint('q6', '/queries/q6', { limit: 200 })
+  const [showAll, setShowAll] = useState(false)
   const total = q6.rows.reduce((s, r) => s + (Number(r.potensiHemat) || 0), 0)
   return (
     <Section title="Penghematan lewat obat generik" desc="Obat luar tanggungan yang punya pengganti generik tertanggung dengan dosis sama, beserta potensi hematnya." tech={[q6]}>
@@ -183,7 +184,7 @@ function Savings() {
                   </tr>
                 </thead>
                 <tbody>
-                  {rows.map((r, i) => (
+                  {(showAll ? rows : rows.slice(0, 10)).map((r, i) => (
                     <tr key={i}>
                       <td>
                         <strong>{r.obatLuarTanggungan}</strong>
@@ -204,6 +205,11 @@ function Savings() {
                 </tbody>
               </table>
             </div>
+            {rows.length > 10 && (
+              <button type="button" className="btn btn-ghost show-all" onClick={() => setShowAll((v) => !v)}>
+                {showAll ? 'Tampilkan 10 teratas' : `Tampilkan semua ${rows.length} obat`}
+              </button>
+            )}
           </div>
         )}
       </QueryState>

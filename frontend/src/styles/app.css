@@ -1851,6 +1851,7 @@ tr.clickable:focus td {
 
 /* Review pasien */
 .patient-head { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding: 20px 24px; margin-bottom: 16px; }
+.patient-id { flex: 1 1 520px; min-width: 0; }
 .patient-id h1 { margin: 0; font-size: 24px; }
 .patient-id p { margin: 4px 0 10px; }
 .patient-status { display: grid; gap: 8px; align-content: start; justify-items: end; min-width: 240px; }

@@ -509,6 +509,40 @@ def query_q8(
 
 
 # =============================================================================
+# MATHIAS ADYA DIWANGKARA SUGANDA (5025231015) — Q5, Q6
+# Teks kueri dibaca dari folder cypher/ (pola sama dengan Q7/Q8).
+# =============================================================================
+
+@router.get("/q5", summary="Q5 (Mathias) — Obat Pantangan Penyakit Penyerta")
+def query_q5(
+    visit_id: str = Query("", description="ID kunjungan (kosong = semua kunjungan)"),
+    bobot_kronis: float = Query(2, ge=1, le=10, description="Pengali skor bila penyakit yang terganggu kronis"),
+):
+    params = {"visitId": visit_id, "bobotKronis": bobot_kronis}
+    return {
+        "queryId": "Q5",
+        "owner": "Mathias Adya Diwangkara Suganda (5025231015)",
+        "params": params,
+        "data": run_read_query(_load_cypher("q5_contraindication_comorbidity.cypher"), params),
+    }
+
+
+@router.get("/q6", summary="Q6 (Mathias) — Penghematan lewat Obat Generik Tertanggung")
+def query_q6(
+    visit_id: str = Query("", description="ID kunjungan (kosong = total seluruh rumah sakit)"),
+    max_unit: int = Query(3, ge=1, le=10, description="Maks. jumlah unit generik untuk menyamai takaran obat asli"),
+    limit: int = Query(50, ge=1, le=200),
+):
+    params = {"visitId": visit_id, "maxUnit": max_unit, "limit": limit}
+    return {
+        "queryId": "Q6",
+        "owner": "Mathias Adya Diwangkara Suganda (5025231015)",
+        "params": params,
+        "data": run_read_query(_load_cypher("q6_generic_substitution_savings.cypher"), params),
+    }
+
+
+# =============================================================================
 # QUERY PENDUKUNG FITUR (bukan bagian Q1–Q8) — dibuat oleh Faisal untuk frontend.
 # Hanya MEMBACA graf. Dipakai halaman Cek interaksi (/cek-interaksi)
 # dan Review pasien (/verifikasi/:visitId).
