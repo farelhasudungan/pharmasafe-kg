@@ -1,6 +1,7 @@
 // Review pasien: daftar MASALAH di resep satu kunjungan + keputusan apoteker per masalah.
 // Data: /api/queries/kunjungan/{id}/masalah (pasangan bentrok + diagnosis), /api/visits/{id}/drugs (stok),
-//       Q5 (pantangan penyerta, Mathias), Q3a (pengganti, Farrel), /api/graph/visit/{id} (graf).
+//       Q5 (pantangan penyerta, Mathias), Q6 (hemat generik per kunjungan, Mathias),
+//       Q3a (pengganti, Farrel), /api/graph/visit/{id} (graf).
 // Keputusan disimpan di browser (hooks/store.js), tidak ditulis ke Neo4j.
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
@@ -140,6 +141,7 @@ export default function ReviewPage() {
   const masalah = useEndpoint('masalah', `/queries/kunjungan/${visitId}/masalah`, {}, { pick: (r) => r.bentrok })
   const drugs = useEndpoint(null, `/visits/${visitId}/drugs`, {}, { pick: pickList })
   const q5 = useEndpoint('q5', '/queries/q5', { visit_id: visitId })
+  const q6 = useEndpoint('q6', '/queries/q6', { visit_id: visitId, limit: 5 })
   const graph = useEndpoint(null, `/graph/visit/${visitId}`, {}, { auto: tab === 'graf', pick: (r) => r.nodes })
   const q1 = useEndpoint('q1', '/queries/q1', { limit: 50 })
 
@@ -338,6 +340,11 @@ export default function ReviewPage() {
                         >
                           Pantangan untuk {r.penyakitTerganggu}
                           {r.kronis ? ' (kronis)' : ''}.
+                          <div className="muted small">
+                            Diberikan untuk penyakit utama ({r.penyakitUtama}) selama {formatNumber(r.durasiHari)} hari, skor konflik{' '}
+                            <b>{formatNumber(r.skorKonflik)}</b>
+                            {r.kronis ? ' (dikali bobot kronis)' : ''}
+                          </div>
                         </ProblemCard>
                       )
                     })}
@@ -385,6 +392,23 @@ export default function ReviewPage() {
               ) : (
                 <p className="muted small">{masalah.raw ? 'Belum ada data obat untuk penyakit pasien ini.' : 'Memuat diagnosis…'}</p>
               )}
+            </Section>
+            <Section title="Hemat dengan obat generik" desc="Obat luar tanggungan di resep ini yang punya pengganti generik tertanggung dengan takaran setara." tech={[q6]}>
+              <QueryState q={q6} empty="Tidak ada obat yang bisa diganti generik." emptyTone="good" skeletonRows={2}>
+                {(rows) => (
+                  <ul className="plain-list">
+                    {rows.map((r) => (
+                      <li key={`${r.obatLuarTanggungan}-${r.penggantiGenerik}`}>
+                        <strong>{r.obatLuarTanggungan}</strong> → {r.penggantiGenerik}
+                        {r.unitPerDosis > 1 ? ` (${r.unitPerDosis} unit)` : ''}
+                        <div className="muted small">
+                          Hemat <span className="good">{formatNumber(r.potensiHemat, 'potensiHemat')}</span> selama {formatNumber(r.totalHariPemakaian)} hari
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </QueryState>
             </Section>
             <Section title="Langkahnya">
               <ol className="howto">
