@@ -1,8 +1,9 @@
+from pathlib import Path
 from typing import Literal
 from fastapi import APIRouter, Query
 from ..db import run_read_query, run_write_query
 
-router = APIRouter(prefix="/api/queries", tags=["Vital Queries (Q1–Q4)"])
+router = APIRouter(prefix="/api/queries", tags=["Vital Queries (Q1–Q8)"])
 
 
 # =============================================================================
@@ -446,6 +447,151 @@ def query_q4b_gds(limit: int = Query(15, ge=1, le=100)):
 
 
 # =============================================================================
-# SLOT UNTUK ANGGOTA LAIN (Mathias: Q5 & Q6, Faisal: Q7 & Q8)
-# Tambahkan endpoint /q5, /q6, /q7, /q8 di bawah ini saat kueri sudah siap.
+# SLOT UNTUK ANGGOTA LAIN (Mathias: Q5 & Q6)
+# Tambahkan endpoint /q5 dan /q6 di sini saat kueri sudah siap.
+# Kontrak yang dipakai frontend (lihat README bagian "Frontend"):
+#   GET /api/queries/q5?visit_id=<id kunjungan, boleh kosong>
+#       data: kunjungan, pasien, drugId, obat, zat, penyakitUtama, penyakitTerganggu,
+#             kronis, durasiHari, skorKonflik
+#   GET /api/queries/q6?limit=<n>
+#       data: obatLuarTanggungan, hargaAsli, penggantiGenerik, hargaGenerik, unitPerDosis,
+#             totalHariPemakaian, potensiHemat, pemasok, leadTimeDays, supplyPrice
 # =============================================================================
+
+
+# =============================================================================
+# FAISAL AZMI SIRAJUDDIN (5025231127) — Q7, Q8
+# Teks kueri dibaca langsung dari folder cypher/ supaya hanya ada SATU sumber:
+# ubah file .cypher-nya, endpoint otomatis ikut berubah (tanpa restart server).
+# =============================================================================
+
+_CYPHER_DIR = Path(__file__).resolve().parents[3] / "cypher"
+
+
+def _load_cypher(filename: str) -> str:
+    """Baca file .cypher, buang baris komentar dan titik koma di akhir."""
+    text = (_CYPHER_DIR / filename).read_text(encoding="utf-8")
+    lines = [line for line in text.splitlines() if not line.strip().startswith("//")]
+    return "\n".join(lines).strip().rstrip(";")
+
+
+@router.get("/q7", summary="Q7 (Faisal) — Rekomendasi Obat Aman untuk Pasangan Penyakit (utama + penyerta)")
+def query_q7(
+    icd_code: str = Query("", description="Kode ICD penyakit utama ATAU penyerta (kosong = semua)"),
+    min_support: int = Query(2, ge=1, le=50, description="Minimal jumlah kunjungan dengan pasangan penyakit itu"),
+    per_pair: int = Query(3, ge=1, le=10, description="Jumlah rekomendasi zat/obat per pasangan penyakit"),
+    limit: int = Query(30, ge=1, le=200),
+):
+    params = {"icdCode": icd_code, "minSupport": min_support, "perPair": per_pair, "limit": limit}
+    return {
+        "queryId": "Q7",
+        "owner": "Faisal Azmi Sirajuddin (5025231127)",
+        "params": params,
+        "data": run_read_query(_load_cypher("q7_disease_pair_safe_recommendation.cypher"), params),
+    }
+
+
+@router.get("/q8", summary="Q8 (Faisal) — Antisipasi Obat Kritis Pemasok Tunggal")
+def query_q8(
+    max_stock: int = Query(50, ge=0, le=1000, description="Stok dianggap hampir habis jika <= nilai ini"),
+    min_visits: int = Query(3, ge=1, le=500, description="Minimal jumlah kunjungan yang memakai obat"),
+    min_lead_time: int = Query(4, ge=0, le=30, description="Minimal lead time pemasok (hari)"),
+    max_alt: int = Query(3, ge=1, le=10, description="Jumlah pemasok/obat alternatif yang ditampilkan"),
+    limit: int = Query(20, ge=1, le=200),
+):
+    params = {"maxStock": max_stock, "minVisits": min_visits, "minLeadTime": min_lead_time, "maxAlt": max_alt, "limit": limit}
+    return {
+        "queryId": "Q8",
+        "owner": "Faisal Azmi Sirajuddin (5025231127)",
+        "params": params,
+        "data": run_read_query(_load_cypher("q8_single_supplier_critical_stock.cypher"), params),
+    }
+
+
+# =============================================================================
+# QUERY PENDUKUNG FITUR (bukan bagian Q1–Q8) — dibuat oleh Faisal untuk frontend.
+# Hanya MEMBACA graf. Dipakai halaman Cek interaksi (/cek-interaksi)
+# dan Review pasien (/verifikasi/:visitId).
+# =============================================================================
+
+@router.get("/penyakit", summary="Pendukung — daftar penyakit yang punya relasi TREATS (Cek interaksi)")
+def list_penyakit():
+    query = """
+    MATCH (ds:Disease)
+    WHERE EXISTS { (:Ingredient)-[:TREATS]->(ds) }
+    RETURN ds.icdCode AS kode, ds.diseaseName AS penyakit, ds:Chronic AS kronis,
+           COUNT { (:Ingredient)-[:TREATS]->(ds) } AS jumlahZat,
+           COUNT { (:Visit)-[:DIAGNOSED_WITH]->(ds) } AS jumlahKunjungan
+    ORDER BY jumlahKunjungan DESC, penyakit ASC
+    """
+    return {"data": run_read_query(query, {})}
+
+
+@router.get("/rekomendasi", summary="Pendukung — rekomendasi & zat yang dihindari untuk kombinasi penyakit (Cek interaksi)")
+def rekomendasi_obat(
+    icd: list[str] = Query(..., description="Kode ICD penyakit, boleh lebih dari satu (?icd=J189&icd=4280). Urutan = prioritas"),
+    per_disease: int = Query(5, ge=1, le=20, description="Jumlah rekomendasi per penyakit"),
+):
+    codes = [c for c in dict.fromkeys(icd) if c][:6]
+    params = {"codes": codes, "perDisease": per_disease}
+    return {
+        "queryId": "Pendukung: rekomendasi",
+        "params": params,
+        "data": run_read_query(_load_cypher("pendukung_rekomendasi_obat_per_penyakit.cypher"), params) if codes else [],
+    }
+
+
+@router.get("/cek-kombinasi", summary="Pendukung — bentrok antar obat terpilih + pantangan terhadap penyakit (Cek interaksi)")
+def cek_kombinasi(
+    drug: list[str] = Query(..., description="ID obat yang dipilih (?drug=DRG0283&drug=DRG0771)"),
+    icd: list[str] = Query([], description="Kode ICD penyakit pasien"),
+):
+    drug_ids = [d for d in dict.fromkeys(drug) if d][:20]
+    bentrok = run_read_query(
+        """
+        MATCH (d1:Drug)-[:MADE_OF]->(i1:Ingredient)-[c:CLASHES_WITH]-(i2:Ingredient)<-[:MADE_OF]-(d2:Drug)
+        WHERE d1.drugId IN $drugIds AND d2.drugId IN $drugIds AND d1.drugId < d2.drugId
+        RETURN d1.name AS obatA, i1.genericName AS zatA, d2.name AS obatB, i2.genericName AS zatB, c.level AS level
+        ORDER BY CASE c.level WHEN 'Major' THEN 0 WHEN 'Moderate' THEN 1 WHEN 'Minor' THEN 2 ELSE 3 END
+        """,
+        {"drugIds": drug_ids},
+    )
+    pantangan = run_read_query(
+        """
+        MATCH (d:Drug)-[:MADE_OF]->(i:Ingredient)-[:UNSAFE_FOR]->(ds:Disease)
+        WHERE d.drugId IN $drugIds AND ds.icdCode IN $codes
+        RETURN d.name AS obat, i.genericName AS zat, ds.diseaseName AS penyakit
+        """,
+        {"drugIds": drug_ids, "codes": icd},
+    )
+    return {"bentrok": bentrok, "pantangan": pantangan}
+
+
+@router.get("/kunjungan/{visit_id}/masalah", summary="Pendukung — pasangan bentrok per kunjungan + diagnosis (Review pasien)")
+def masalah_kunjungan(visit_id: str):
+    bentrok = run_read_query(
+        """
+        MATCH (v:Visit {visitId: $visitId})-[:GIVEN_PRESCRIPTION]->(:Prescription)-[:CONTAINS_DRUG]->(d1:Drug)-[:MADE_OF]->(i1:Ingredient)
+        MATCH (v)-[:GIVEN_PRESCRIPTION]->(:Prescription)-[:CONTAINS_DRUG]->(d2:Drug)-[:MADE_OF]->(i2:Ingredient)
+        WHERE i1.ingrId < i2.ingrId
+        MATCH (i1)-[c:CLASHES_WITH]-(i2)
+        WHERE c.level IN ['Major', 'Moderate']
+        WITH i1, i2, c.level AS level,
+             collect(DISTINCT {idObat: d1.drugId, obat: d1.name, stok: d1.stock}) AS obatA,
+             collect(DISTINCT {idObat: d2.drugId, obat: d2.name, stok: d2.stock}) AS obatB
+        RETURN i1.ingrId AS idZatA, i1.genericName AS zatA, i2.ingrId AS idZatB, i2.genericName AS zatB,
+               level, obatA, obatB
+        ORDER BY CASE level WHEN 'Major' THEN 0 ELSE 1 END, zatA, zatB
+        """,
+        {"visitId": visit_id},
+    )
+    diagnosis = run_read_query(
+        """
+        MATCH (v:Visit {visitId: $visitId})-[r:DIAGNOSED_WITH]->(ds:Disease)
+        RETURN ds.icdCode AS kode, ds.diseaseName AS penyakit, coalesce(r.isPrimary, false) AS utama,
+               ds:Chronic AS kronis, EXISTS { (:Ingredient)-[:TREATS]->(ds) } AS adaDataObat
+        ORDER BY utama DESC, adaDataObat DESC, penyakit ASC
+        """,
+        {"visitId": visit_id},
+    )
+    return {"visitId": visit_id, "bentrok": bentrok, "diagnosis": diagnosis}
